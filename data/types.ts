@@ -1,0 +1,31 @@
+export type Level = "co-ban" | "trung-cap" | "nang-cao";
+export type Skill = "tu-vung" | "ngu-phap" | "phat-am";
+
+export interface Section {
+  id: string;
+  slug: string;
+  title: string;
+  order: number;
+  driveFileId: string;
+}
+
+export interface Lesson {
+  slug: string;
+  title: string;
+  order: number;
+  sections: Section[];
+}
+
+export interface Category {
+  slug: string;
+  title: string;
+  order: number;
+  level: Level;
+  skill: Skill;
+  driveFolderId: string;
+  lessons: Lesson[];
+}
+
+export interface CourseData {
+  categories: Category[];
+}
