@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import SectionListItem from "@/components/SectionListItem";
 import ProgressBadge from "@/components/ProgressBadge";
-import { getAllCategories, getLesson } from "@/lib/course";
+import { getAllCategories, getLesson, sectionKey } from "@/lib/course";
+import { getExercisesForLesson } from "@/lib/exercises";
 
 export function generateStaticParams() {
   return getAllCategories().flatMap((category) =>
@@ -32,6 +33,7 @@ export default async function LessonPage({
   const found = getLesson(categorySlug, lessonSlug);
   if (!found) notFound();
   const { category, lesson } = found;
+  const exerciseSet = getExercisesForLesson(categorySlug, lessonSlug);
 
   return (
     <div className="flex flex-col gap-6">
@@ -46,7 +48,17 @@ export default async function LessonPage({
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-6">
         <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
         <div className="flex items-center gap-3">
-          <ProgressBadge sectionIds={lesson.sections.map((s) => s.id)} />
+          <ProgressBadge
+            sectionIds={lesson.sections.map((s) => sectionKey(category.slug, lesson.slug, s.slug))}
+          />
+          {exerciseSet && (
+            <Link
+              href={`/${category.slug}/${lesson.slug}/luyen-tap`}
+              className="rounded-md border border-primary px-4 py-2 text-sm font-medium text-primary transition-colors hover:bg-accent-soft"
+            >
+              Luyện tập
+            </Link>
+          )}
           {lesson.sections.length > 0 && (
             <Link
               href={`/${category.slug}/${lesson.slug}/${lesson.sections[0].slug}`}

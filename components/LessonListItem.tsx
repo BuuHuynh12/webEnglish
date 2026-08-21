@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Lesson } from "@/data/types";
+import { sectionKey } from "@/lib/course";
 import ProgressBadge from "@/components/ProgressBadge";
 
 export default function LessonListItem({
@@ -23,7 +24,9 @@ export default function LessonListItem({
           {lesson.sections.length > 0 ? `${lesson.sections.length} video` : "Chưa có video"}
         </p>
       </div>
-      <ProgressBadge sectionIds={lesson.sections.map((s) => s.id)} />
+      <ProgressBadge
+        sectionIds={lesson.sections.map((s) => sectionKey(categorySlug, lesson.slug, s.slug))}
+      />
       <span aria-hidden="true" className="shrink-0 text-muted-foreground">
         →
       </span>

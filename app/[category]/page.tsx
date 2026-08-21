@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import LessonListItem from "@/components/LessonListItem";
 import ProgressBadge from "@/components/ProgressBadge";
 import SkillIcon from "@/components/SkillIcon";
-import { LEVEL_LABELS, SKILL_LABELS, getAllCategories, getAllSectionIds, getCategory } from "@/lib/course";
+import { LEVEL_LABELS, SKILL_LABELS, getAllCategories, getAllSectionKeys, getCategory } from "@/lib/course";
 
 export function generateStaticParams() {
   return getAllCategories().map((category) => ({ category: category.slug }));
@@ -53,7 +53,7 @@ export default async function CategoryPage({
             </h1>
           </div>
         </div>
-        <ProgressBadge sectionIds={getAllSectionIds(category.lessons)} />
+        <ProgressBadge sectionIds={getAllSectionKeys(category.slug, category.lessons)} />
       </div>
 
       <div className="flex flex-col gap-3">

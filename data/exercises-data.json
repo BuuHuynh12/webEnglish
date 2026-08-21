@@ -1,0 +1,74 @@
+[
+  {
+    "categorySlug": "1-tu-vung-co-ban",
+    "lessonSlug": "lesson-1-mo-dau",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "question": "Người đến từ nước Pháp (France) được gọi là gì?",
+        "options": ["French", "Frence", "Franch", "Francish"],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "15 trong tiếng Anh viết là gì?",
+        "options": ["Fifteen", "Fivteen", "Fifteenth", "Fifty"],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple-choice",
+        "question": "Từ nào trái nghĩa với \"happy\"?",
+        "options": ["Sad", "Angry", "Excited", "Tired"],
+        "answerIndex": 0
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Someone from Vietnam is called a ___.",
+        "answer": "Vietnamese"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "20 in English is ___.",
+        "answer": "twenty"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "The opposite of \"big\" is ___.",
+        "answer": "small",
+        "hint": "Bắt đầu bằng chữ S"
+      }
+    ]
+  },
+  {
+    "categorySlug": "3-phat-am-co-ban",
+    "lessonSlug": "lesson-1-tong-quan-phat-am",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "question": "Âm \"th\" trong từ \"think\" được phát âm bằng cách nào?",
+        "options": [
+          "Đặt đầu lưỡi giữa hai hàm răng và đẩy hơi ra",
+          "Chạm lưỡi vào vòm miệng trên",
+          "Mím hai môi lại rồi bật ra",
+          "Đẩy hơi qua mũi"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "speaking",
+        "instruction": "Đọc to từ sau, chú ý âm /θ/ (th vô thanh, đặt lưỡi giữa hai hàm răng):",
+        "targetText": "think"
+      },
+      {
+        "type": "speaking",
+        "instruction": "Đọc to từ sau, chú ý âm /ð/ (th hữu thanh, rung dây thanh quản):",
+        "targetText": "this"
+      },
+      {
+        "type": "speaking",
+        "instruction": "Đọc to cả câu sau, chú ý lên giọng ở cuối câu hỏi:",
+        "targetText": "How are you today?"
+      }
+    ]
+  }
+]

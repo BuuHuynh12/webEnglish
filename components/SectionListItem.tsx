@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import type { Section } from "@/data/types";
+import { sectionKey } from "@/lib/course";
 import { useSectionComplete } from "@/hooks/useProgress";
 
 export default function SectionListItem({
@@ -15,7 +16,7 @@ export default function SectionListItem({
   section: Section;
   active?: boolean;
 }) {
-  const { complete, loaded } = useSectionComplete(section.id);
+  const { complete, loaded } = useSectionComplete(sectionKey(categorySlug, lessonSlug, section.slug));
 
   return (
     <Link
