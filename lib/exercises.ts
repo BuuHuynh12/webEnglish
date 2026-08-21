@@ -11,7 +11,3 @@ export function getExercisesForLesson(
     (set) => set.categorySlug === categorySlug && set.lessonSlug === lessonSlug
   );
 }
-
-export function getAllExerciseLessonKeys(): { categorySlug: string; lessonSlug: string }[] {
-  return exerciseData.map(({ categorySlug, lessonSlug }) => ({ categorySlug, lessonSlug }));
-}

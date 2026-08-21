@@ -1,8 +1,14 @@
+import { auth, isSessionActive } from "@/auth";
 import { getSection } from "@/lib/course";
 
 export const runtime = "nodejs";
 
 export async function GET(request: Request) {
+  const session = await auth();
+  if (!isSessionActive(session)) {
+    return new Response("Chưa đăng nhập hoặc tài khoản đã hết hạn.", { status: 401 });
+  }
+
   const { searchParams } = new URL(request.url);
   const category = searchParams.get("category");
   const lesson = searchParams.get("lesson");

@@ -3,14 +3,7 @@ import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ExerciseList from "@/components/ExerciseList";
 import { getLesson } from "@/lib/course";
-import { getAllExerciseLessonKeys, getExercisesForLesson } from "@/lib/exercises";
-
-export function generateStaticParams() {
-  return getAllExerciseLessonKeys().map(({ categorySlug, lessonSlug }) => ({
-    category: categorySlug,
-    lesson: lessonSlug,
-  }));
-}
+import { getExercisesForLesson } from "@/lib/exercises";
 
 export async function generateMetadata({
   params,

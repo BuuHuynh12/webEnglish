@@ -4,20 +4,8 @@ import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import VideoEmbed from "@/components/VideoEmbed";
 import CompleteToggle from "@/components/CompleteToggle";
-import { getAdjacentSections, getAllCategories, getSection, sectionKey } from "@/lib/course";
+import { getAdjacentSections, getSection, sectionKey } from "@/lib/course";
 import { getExercisesForLesson } from "@/lib/exercises";
-
-export function generateStaticParams() {
-  return getAllCategories().flatMap((category) =>
-    category.lessons.flatMap((lesson) =>
-      lesson.sections.map((section) => ({
-        category: category.slug,
-        lesson: lesson.slug,
-        section: section.slug,
-      }))
-    )
-  );
-}
 
 export async function generateMetadata({
   params,

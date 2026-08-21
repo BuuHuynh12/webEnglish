@@ -4,11 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import LessonListItem from "@/components/LessonListItem";
 import ProgressBadge from "@/components/ProgressBadge";
 import SkillIcon from "@/components/SkillIcon";
-import { LEVEL_LABELS, SKILL_LABELS, getAllCategories, getAllSectionKeys, getCategory } from "@/lib/course";
-
-export function generateStaticParams() {
-  return getAllCategories().map((category) => ({ category: category.slug }));
-}
+import { LEVEL_LABELS, SKILL_LABELS, getAllSectionKeys, getCategory } from "@/lib/course";
 
 export async function generateMetadata({
   params,

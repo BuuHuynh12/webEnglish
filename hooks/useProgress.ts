@@ -1,34 +1,19 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { getCompletedCount, isSectionComplete, toggleSectionComplete } from "@/lib/progress";
+import { useProgressContext } from "@/components/ProgressProvider";
 
 export function useSectionComplete(sectionId: string) {
-  const [loaded, setLoaded] = useState(false);
-  const [complete, setComplete] = useState(false);
-
-  useEffect(() => {
-    setComplete(isSectionComplete(sectionId));
-    setLoaded(true);
-  }, [sectionId]);
-
-  function toggle() {
-    const nowComplete = toggleSectionComplete(sectionId);
-    setComplete(nowComplete);
-  }
-
-  return { complete, toggle, loaded };
+  const { completed, loaded, toggle } = useProgressContext();
+  return {
+    complete: completed.has(sectionId),
+    toggle: () => toggle(sectionId),
+    loaded,
+  };
 }
 
 export function useProgressCount(sectionIds: string[]) {
-  const [loaded, setLoaded] = useState(false);
-  const [completed, setCompleted] = useState(0);
-
-  useEffect(() => {
-    setCompleted(getCompletedCount(sectionIds));
-    setLoaded(true);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sectionIds.join(",")]);
-
-  return { completed, total: sectionIds.length, loaded };
+  const { completed, loaded } = useProgressContext();
+  const total = sectionIds.length;
+  const done = sectionIds.filter((id) => completed.has(id)).length;
+  return { completed: done, total, loaded };
 }

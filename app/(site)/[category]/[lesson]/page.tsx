@@ -4,14 +4,8 @@ import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import SectionListItem from "@/components/SectionListItem";
 import ProgressBadge from "@/components/ProgressBadge";
-import { getAllCategories, getLesson, sectionKey } from "@/lib/course";
+import { getLesson, sectionKey } from "@/lib/course";
 import { getExercisesForLesson } from "@/lib/exercises";
-
-export function generateStaticParams() {
-  return getAllCategories().flatMap((category) =>
-    category.lessons.map((lesson) => ({ category: category.slug, lesson: lesson.slug }))
-  );
-}
 
 export async function generateMetadata({
   params,
