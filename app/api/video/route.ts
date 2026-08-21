@@ -7,7 +7,7 @@ export async function GET(request: Request) {
   const category = searchParams.get("category");
   const lesson = searchParams.get("lesson");
   const section = searchParams.get("section");
-  const apiKey = process.env.GOOGLE_DRIVE_API_KEY || process.env.GEMINI_API_KEY;
+  const apiKey = process.env.GOOGLE_DRIVE_API_KEY;
 
   if (!category || !lesson || !section) {
     return new Response("Thiếu tham số.", { status: 400 });
