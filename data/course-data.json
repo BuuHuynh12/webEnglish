@@ -1,3 +1,1989 @@
 {
-  "categories": []
+  "categories": [
+    {
+      "slug": "1-tu-vung-co-ban",
+      "title": "1. Từ vựng cơ bản",
+      "order": 1,
+      "level": "co-ban",
+      "skill": "tu-vung",
+      "driveFolderId": "1RkyVlonzXWOX_kC9DHKJNHU0IZJM6vQq",
+      "lessons": [
+        {
+          "slug": "lesson-1-mo-dau",
+          "title": "Lesson 1 Mở đầu",
+          "order": 1,
+          "driveFolderId": "1EfGODEf90FGocgh_faVlQOrSKVEpvcyj",
+          "sections": [
+            {
+              "id": "1WVr1TtGMviJa8p370r9LY1mL9hOVGPoG",
+              "slug": "section-1-quoc-gia-va-quoc-tich",
+              "title": "Section 1 Quốc gia và quốc tịch",
+              "order": 1,
+              "driveFileId": "1WVr1TtGMviJa8p370r9LY1mL9hOVGPoG"
+            },
+            {
+              "id": "1AZ47wWf9BZbCcEyGhVLwYejjrbBptCtn",
+              "slug": "section-2-so-dem",
+              "title": "Section 2 Số đếm",
+              "order": 2,
+              "driveFileId": "1AZ47wWf9BZbCcEyGhVLwYejjrbBptCtn"
+            },
+            {
+              "id": "1KW4BA1oOUvCFyWIB7ERLv1XFjRe0t1qH",
+              "slug": "section-3-cac-tinh-tu-pho-bien",
+              "title": "Section 3 Các tính từ phổ biến",
+              "order": 3,
+              "driveFileId": "1KW4BA1oOUvCFyWIB7ERLv1XFjRe0t1qH"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-the-gioi-tu-nhien",
+          "title": "Lesson 2 Thế giới tự nhiên",
+          "order": 2,
+          "driveFolderId": "1UYL5q9F6IuRjO0LXTilitYmDHITcbLpC",
+          "sections": [
+            {
+              "id": "1dhNGkUlSSzZKbd0G46wGL4ZsfDl4R6Kk",
+              "slug": "section-1-thoi-tiet",
+              "title": "Section 1 Thời tiết",
+              "order": 1,
+              "driveFileId": "1dhNGkUlSSzZKbd0G46wGL4ZsfDl4R6Kk"
+            },
+            {
+              "id": "1Do3oAhnKo7O63m7U0gPAXQfLIrgLPR_A",
+              "slug": "section-2-cac-loai-dong-vat",
+              "title": "Section 2 Các loại động vật",
+              "order": 2,
+              "driveFileId": "1Do3oAhnKo7O63m7U0gPAXQfLIrgLPR_A"
+            },
+            {
+              "id": "13OVYh00kwlgKDNOSdY5w-f3ODn-Mrpdn",
+              "slug": "section-3-dia-diem",
+              "title": "Section 3 Địa điểm",
+              "order": 3,
+              "driveFileId": "13OVYh00kwlgKDNOSdY5w-f3ODn-Mrpdn"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-hoat-dong-hang-ngay",
+          "title": "Lesson 3 Hoạt động hàng ngày",
+          "order": 3,
+          "driveFolderId": "1xijNswP7ILxTwSji7OMbZhXmwxi-IMMS",
+          "sections": [
+            {
+              "id": "1m5rIpEGNhdgT3b-Ssf4B7yMujFLL6pFd",
+              "slug": "ha-trang-vocab-14-lesson-3-section-1",
+              "title": "Ha Trang - Vocab 14 - Lesson 3 - Section 1",
+              "order": 1,
+              "driveFileId": "1m5rIpEGNhdgT3b-Ssf4B7yMujFLL6pFd"
+            },
+            {
+              "id": "1hiEm1AmOW5skP0YY5D7ELsyFg0rsg73f",
+              "slug": "les-3-sec-2-vocab-1-4",
+              "title": "Les 3_Sec 2_Vocab 1-4",
+              "order": 2,
+              "driveFileId": "1hiEm1AmOW5skP0YY5D7ELsyFg0rsg73f"
+            },
+            {
+              "id": "1OTpVLf7JjvCzB0uIjW_h2CGZgLWn1lm5",
+              "slug": "les-3-sec-3-vocab-1-4",
+              "title": "Les 3_Sec 3_Vocab 1-4",
+              "order": 3,
+              "driveFileId": "1OTpVLf7JjvCzB0uIjW_h2CGZgLWn1lm5"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4-gia-dinh",
+          "title": "Lesson 4 Gia đình",
+          "order": 4,
+          "driveFolderId": "1AtuE4KQGDTiZdogbTO7h-HIU3iq_iw5k",
+          "sections": [
+            {
+              "id": "1ofHtGCT4YWfBTswZQvL556Yahry-71RS",
+              "slug": "slides-les-4-sec-1",
+              "title": "[Slides_Les 4_Sec 1]-",
+              "order": 1,
+              "driveFileId": "1ofHtGCT4YWfBTswZQvL556Yahry-71RS"
+            },
+            {
+              "id": "1AaTlNpr0wABpUqd6Qp_dS4piYbrPVptr",
+              "slug": "ha-trang-vocabulary-1-4-lesson4-sec2",
+              "title": "Ha Trang Vocabulary 1-4 LESSON4 SEC2",
+              "order": 2,
+              "driveFileId": "1AaTlNpr0wABpUqd6Qp_dS4piYbrPVptr"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-5-kien-truc-va-noi-that",
+          "title": "Lesson 5 Kiến trúc và nội thất",
+          "order": 5,
+          "driveFolderId": "16YCk7B4nGqHayZ6RsRv0hcVn5gpHf7C3",
+          "sections": [
+            {
+              "id": "13X1-7KKRJkFCoRV-uGfTkuJndgki7VCg",
+              "slug": "ha-trang-ielts-10-40-lesson-5-section-1-vocabulary-fix-3",
+              "title": "Hà Trang IELTS 10-40 - Lesson 5 - Section 1 - Vocabulary fix 3",
+              "order": 1,
+              "driveFileId": "13X1-7KKRJkFCoRV-uGfTkuJndgki7VCg"
+            },
+            {
+              "id": "1uzEvjLAByoGQYFewhMQp9CAwvS0JsFDy",
+              "slug": "slides-les-5-sec-2",
+              "title": "[Slides_Les 5_Sec 2]",
+              "order": 2,
+              "driveFileId": "1uzEvjLAByoGQYFewhMQp9CAwvS0JsFDy"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6-suc-khoe",
+          "title": "Lesson 6 Sức khỏe",
+          "order": 6,
+          "driveFolderId": "1-t0eE4Wu2u7BRb5sDATG9YaFtI-7elSV",
+          "sections": [
+            {
+              "id": "1JhBDqtinQe8ThTI31Q_qCpkTq0mOgXpq",
+              "slug": "slides-les-6-sec-1",
+              "title": "_[Slides_Les 6_Sec 1]-",
+              "order": 1,
+              "driveFileId": "1JhBDqtinQe8ThTI31Q_qCpkTq0mOgXpq"
+            },
+            {
+              "id": "1b06VFE0X6qLAZD_X96aplrB6qJzHfgu6",
+              "slug": "ha-trang-ielts-10-40-lesson-6-section-2-vocabulary-fix-4",
+              "title": "HA TRANG IELTS 10-40 - Lesson 6 - Section 2 - Vocabulary fix 4",
+              "order": 2,
+              "driveFileId": "1b06VFE0X6qLAZD_X96aplrB6qJzHfgu6"
+            },
+            {
+              "id": "1eMXH2Q9PIUKvlIGqeYNIDLi5cODt5zhW",
+              "slug": "ha-trang-ielts-10-40-lesson-6-section-3-vocabulary-fix-3",
+              "title": "HA TRANG IELTS 10-40 - Lesson 6 - Section 3 - Vocabulary fix 3",
+              "order": 3,
+              "driveFileId": "1eMXH2Q9PIUKvlIGqeYNIDLi5cODt5zhW"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7-cuoc-song-sinh-vien",
+          "title": "Lesson 7 Cuộc sống sinh viên",
+          "order": 7,
+          "driveFolderId": "186x3FgBeqEh3oIXCXioypGOylw-rEzSx",
+          "sections": [
+            {
+              "id": "1ILMJNENrdtCnXyC6idxDJ4y58NIXPCf7",
+              "slug": "ha-trang-vocabulary-1-4-lesson7-sec1",
+              "title": "Ha Trang Vocabulary 1-4 LESSON7 SEC1",
+              "order": 1,
+              "driveFileId": "1ILMJNENrdtCnXyC6idxDJ4y58NIXPCf7"
+            },
+            {
+              "id": "1GkIZxdPh0QntuousnEVKWj9-MLv9coOz",
+              "slug": "ha-trang-vocabulary-les7-sec2",
+              "title": "Ha Trang Vocabulary LES7 SEC2",
+              "order": 2,
+              "driveFileId": "1GkIZxdPh0QntuousnEVKWj9-MLv9coOz"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-8-thoi-gian-ranh-roi",
+          "title": "Lesson 8 Thời gian rảnh rỗi",
+          "order": 8,
+          "driveFolderId": "1WeA4kGdvqbja4-zai93Xn-IQ-8GpyFpe",
+          "sections": [
+            {
+              "id": "1P_BxIjN84ZsbSUICYUAV8v1w_j3CKvUd",
+              "slug": "ha-trang-vocab-14-lesson-8-section-1",
+              "title": "Ha Trang - Vocab 14 - Lesson 8 - Section 1",
+              "order": 1,
+              "driveFileId": "1P_BxIjN84ZsbSUICYUAV8v1w_j3CKvUd"
+            },
+            {
+              "id": "1ICSSILZ3lUx3dehWAjqQoPa0anZJ711X",
+              "slug": "ha-trang-vocab-14-lesson-8-section-2",
+              "title": "Ha Trang - Vocab 14 - Lesson 8 - Section 2",
+              "order": 2,
+              "driveFileId": "1ICSSILZ3lUx3dehWAjqQoPa0anZJ711X"
+            },
+            {
+              "id": "17X5RgexRLdEW9g712T3vZfLm53qUN966",
+              "slug": "slides-les-8-sec-3",
+              "title": "[Slides_Les 8_Sec 3]",
+              "order": 3,
+              "driveFileId": "17X5RgexRLdEW9g712T3vZfLm53qUN966"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-9-cong-viec-va-dong-nghiep",
+          "title": "Lesson 9 Công việc và đồng nghiệp",
+          "order": 9,
+          "driveFolderId": "1PvCpztOcWeNDXYZ071EnKuRzywy2bS5g",
+          "sections": [
+            {
+              "id": "1S9kBy2dwM38xHxUcvHZzYvEdzaFD0e1u",
+              "slug": "ha-trang-vocab-14-lesson-9-section-1",
+              "title": "Ha Trang - Vocab 14 - Lesson 9 - Section 1",
+              "order": 1,
+              "driveFileId": "1S9kBy2dwM38xHxUcvHZzYvEdzaFD0e1u"
+            },
+            {
+              "id": "1vpFpSyMyfpSGvEr6pAA-j5lMMsMI6Y2C",
+              "slug": "slides-les-9-sec-2",
+              "title": "[Slides_Les 9_Sec 2]",
+              "order": 2,
+              "driveFileId": "1vpFpSyMyfpSGvEr6pAA-j5lMMsMI6Y2C"
+            },
+            {
+              "id": "19TxYwPy7XJNJ9BxeCDr651S4Ibp29zZr",
+              "slug": "ha-trang-vocab14-les9-sec3",
+              "title": "ha trang _vocab14_les9_sec3",
+              "order": 3,
+              "driveFileId": "19TxYwPy7XJNJ9BxeCDr651S4Ibp29zZr"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-10-cong-nghe",
+          "title": "Lesson 10 Công nghệ",
+          "order": 10,
+          "driveFolderId": "1j7R7x_WptPyiyGRC8wwKVd328LZHsMW_",
+          "sections": [
+            {
+              "id": "1gG63kxwHoOVheJfbUwpPVzLPtSKNJy0F",
+              "slug": "ha-trang-vocabulary-1-4-lesson10-1",
+              "title": "Ha Trang Vocabulary 1-4 LESSON10_1",
+              "order": 1,
+              "driveFileId": "1gG63kxwHoOVheJfbUwpPVzLPtSKNJy0F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "2-ngu-phap-co-ban",
+      "title": "2. Ngữ pháp cơ bản",
+      "order": 2,
+      "level": "co-ban",
+      "skill": "ngu-phap",
+      "driveFolderId": "19N8G_bJm0dLzV-BANWMpzs-oQDDMB3bP",
+      "lessons": [
+        {
+          "slug": "lesson-1-mo-dau",
+          "title": "Lesson 1 Mở đầu",
+          "order": 1,
+          "driveFolderId": "1j0pvUaV3ZI7DMRNEMz8NCgwcAqyUZikf",
+          "sections": [
+            {
+              "id": "1pxUUdZqBo6IV-K_qUy4Rt4Edr_AG6UXm",
+              "slug": "huyenbe-grammar14-les1-final",
+              "title": "HuyenBe_Grammar14_Les1_Final",
+              "order": 1,
+              "driveFileId": "1pxUUdZqBo6IV-K_qUy4Rt4Edr_AG6UXm"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-danh-tu",
+          "title": "Lesson 2 Danh từ",
+          "order": 2,
+          "driveFolderId": "1ew-APNZaFkGMboxFcy04x96VtCv_fTnW",
+          "sections": [
+            {
+              "id": "1X4hkcKOeWHnWvwAkDl3tlRfnpbHpV4_7",
+              "slug": "huyenbe-grammar14-les2-sec1",
+              "title": "HuyenBe_Grammar14_Les2_sec1",
+              "order": 1,
+              "driveFileId": "1X4hkcKOeWHnWvwAkDl3tlRfnpbHpV4_7"
+            },
+            {
+              "id": "1mTrL1FeFjjDKZ-j7DBZWBV1Xd1DzzObj",
+              "slug": "huyenbe-grammar14-les2-sec2",
+              "title": "HuyenBe_Grammar14_Les2_sec2",
+              "order": 2,
+              "driveFileId": "1mTrL1FeFjjDKZ-j7DBZWBV1Xd1DzzObj"
+            },
+            {
+              "id": "1E20MWIwuVU2-5HSUzRf5BhFqjkF8w3Dn",
+              "slug": "lesson2-slide-section3-quantifiers-edited2509",
+              "title": "Lesson2_Slide_Section3_Quantifiers_Edited2509",
+              "order": 3,
+              "driveFileId": "1E20MWIwuVU2-5HSUzRf5BhFqjkF8w3Dn"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-su-so-huu-va-dai-tu",
+          "title": "Lesson 3 Sự sở hữu và Đại từ",
+          "order": 3,
+          "driveFolderId": "191mpjaamlYucaMBO8LDZXd-jA2nVR4Dh",
+          "sections": [
+            {
+              "id": "1-kWTMRTf2xli_0tvUXAsMpMWGIeTDuuf",
+              "slug": "huyenbe-grammar14-les3-sec1",
+              "title": "HuyenBe_Grammar14_Les3_Sec1",
+              "order": 1,
+              "driveFileId": "1-kWTMRTf2xli_0tvUXAsMpMWGIeTDuuf"
+            },
+            {
+              "id": "1iP_Dawn-E0LqL4iqxZu2b0Okm8NsQQYb",
+              "slug": "hp-grammar14-les3-sec2",
+              "title": "HP_Grammar14_Les3_Sec2",
+              "order": 2,
+              "driveFileId": "1iP_Dawn-E0LqL4iqxZu2b0Okm8NsQQYb"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4-mind-maps-1",
+          "title": "Lesson 4 Mind maps 1",
+          "order": 4,
+          "driveFolderId": "1eOQ7hqmVQrb9vQIMwV0KS5D-eh6_dlCW",
+          "sections": []
+        },
+        {
+          "slug": "lesson-5-gioi-tu",
+          "title": "Lesson 5 Giới từ",
+          "order": 5,
+          "driveFolderId": "146qCJVKoqhzXi5XHVLUlkwqvijE3BSvu",
+          "sections": [
+            {
+              "id": "1xeBs3WW4VOnGgKu4j1LSw6Klw3LIJBmn",
+              "slug": "hp-grammar14-less4",
+              "title": "HP_Grammar14_Less4",
+              "order": 1,
+              "driveFileId": "1xeBs3WW4VOnGgKu4j1LSw6Klw3LIJBmn"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6-tinh-tu-va-trang-tu",
+          "title": "Lesson 6 Tính từ và Trạng từ",
+          "order": 6,
+          "driveFolderId": "1UVq6JMIzgXZMZtzP7qvm2_njNnyOBVG8",
+          "sections": [
+            {
+              "id": "1NHyVQqFLxuGtk4oe7Wy0T8Bhef9RMg6V",
+              "slug": "huyenbe-grammar14-less5-sec1",
+              "title": "HuyenBe_Grammar14_Less5_Sec1",
+              "order": 1,
+              "driveFileId": "1NHyVQqFLxuGtk4oe7Wy0T8Bhef9RMg6V"
+            },
+            {
+              "id": "1y2OghP9oP7E8zGUQ7nOhH9c6msGtVDPS",
+              "slug": "huyenbe-grammar14-less5-sec2",
+              "title": "HuyenBe_Grammar14_Less5_Sec2",
+              "order": 2,
+              "driveFileId": "1y2OghP9oP7E8zGUQ7nOhH9c6msGtVDPS"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7-mind-maps-2",
+          "title": "Lesson 7 Mind maps 2",
+          "order": 7,
+          "driveFolderId": "1zdU_89PsQR_mN8GlAHNt1vA0xSrnfD7K",
+          "sections": []
+        },
+        {
+          "slug": "lesson-8-dong-tu-va-thoi-dong-tu-1",
+          "title": "Lesson 8 Động từ và Thời động từ 1",
+          "order": 8,
+          "driveFolderId": "1XVuH0TVP1rcrzlQ9tZf_-qlsM5JIa55u",
+          "sections": [
+            {
+              "id": "12Hala5CkF_TW0jrbg_CbsJL5RhHjaNd3",
+              "slug": "huyenbe-grammar14-less6-sec1",
+              "title": "HuyenBe_Grammar14_Less6_Sec1",
+              "order": 1,
+              "driveFileId": "12Hala5CkF_TW0jrbg_CbsJL5RhHjaNd3"
+            },
+            {
+              "id": "1YWreXljSNm27twJ2wnkjer5FIxJwUvDT",
+              "slug": "huyen-be-grammar-14-lesson-6-section-2-present-continuous",
+              "title": "Huyen Be - Grammar 14 - Lesson 6 - Section 2 - Present Continuous",
+              "order": 2,
+              "driveFileId": "1YWreXljSNm27twJ2wnkjer5FIxJwUvDT"
+            },
+            {
+              "id": "1apl5WjC3Kv2ADnH5m0tBfK8ilAPYhVhR",
+              "slug": "huyen-be-grammar-14-lesson-6-section-3-present-simple",
+              "title": "Huyen Be - Grammar 14 - Lesson 6 - Section 3 - Present simple",
+              "order": 3,
+              "driveFileId": "1apl5WjC3Kv2ADnH5m0tBfK8ilAPYhVhR"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-9-dong-tu-va-thoi-dong-tu-2",
+          "title": "Lesson 9 Động từ và Thời động từ 2",
+          "order": 9,
+          "driveFolderId": "1rykMeOJuulk698VDeNfxTT0ywZRTO_6t",
+          "sections": [
+            {
+              "id": "1Qa8dn3gfWCsWGPD9WNEp88eGURYAFz0E",
+              "slug": "huyen-be-grammar-14-lesson-7-section-1-past-simple",
+              "title": "Huyen Be - Grammar 14 - Lesson 7 - Section 1 - Past Simple",
+              "order": 1,
+              "driveFileId": "1Qa8dn3gfWCsWGPD9WNEp88eGURYAFz0E"
+            },
+            {
+              "id": "1_7WrzL79DR-SsFzHQkiOOcTpL_8NzSd8",
+              "slug": "huyen-be-grammar-14-lesson-7-section-2-future-goingto",
+              "title": "Huyen Be - Grammar 14 - Lesson 7 - Section 2 - Future & Goingto",
+              "order": 2,
+              "driveFileId": "1_7WrzL79DR-SsFzHQkiOOcTpL_8NzSd8"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-10-mind-maps-3",
+          "title": "Lesson 10 Mind maps 3",
+          "order": 10,
+          "driveFolderId": "1lx-NEo_HAAQcctUlIM_MJCDNv2Z3F6_P",
+          "sections": []
+        },
+        {
+          "slug": "lesson-11-trat-tu-tu-va-cac-cau-truc-cau",
+          "title": "Lesson 11 Trật tự từ và các cấu trúc câu",
+          "order": 11,
+          "driveFolderId": "1dUcVQ7OUXLASLWLBqAAM2v-UZfbGW0Zg",
+          "sections": [
+            {
+              "id": "18flJMnf5m_od213-XDy81V_EIqzd8yLL",
+              "slug": "grammar-1-4-ms-huyen-be-lesson-8-sec-1",
+              "title": "Grammar 1-4_Ms Huyen Be_ Lesson 8_sec 1",
+              "order": 1,
+              "driveFileId": "18flJMnf5m_od213-XDy81V_EIqzd8yLL"
+            },
+            {
+              "id": "1ATSaB6CWLMvJPmPd3KuLS-quGJhx7bZn",
+              "slug": "huyen-be-grammar14-lesson8-sec2",
+              "title": "Huyen Be_ Grammar14_Lesson8_sec2",
+              "order": 2,
+              "driveFileId": "1ATSaB6CWLMvJPmPd3KuLS-quGJhx7bZn"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-12-mind-maps-4",
+          "title": "Lesson 12 Mind maps 4",
+          "order": 12,
+          "driveFolderId": "1N5tOQkRzXjipZh0i5GIH9YUkPhZotIdO",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "slug": "3-phat-am-co-ban",
+      "title": "3. Phát âm cơ bản",
+      "order": 3,
+      "level": "co-ban",
+      "skill": "phat-am",
+      "driveFolderId": "1sKoIOUm9lm5keNcPl9PI0L_Dnc9zDWiX",
+      "lessons": [
+        {
+          "slug": "lesson-1-tong-quan-phat-am",
+          "title": "Lesson 1 Tổng quan phát âm",
+          "order": 1,
+          "driveFolderId": "1MLlSuRruq9SxT5IlTQzmVLIr0Jilh4Ts",
+          "sections": [
+            {
+              "id": "1WXf4nbXpd2NOMs5vEZ7EotgdlRqEayuY",
+              "slug": "les1-sec1-s1",
+              "title": "Les1 Sec1 S1",
+              "order": 1,
+              "driveFileId": "1WXf4nbXpd2NOMs5vEZ7EotgdlRqEayuY"
+            },
+            {
+              "id": "1MJXJF7YBqeaDHPlArSPEpaMRAqtm2tT0",
+              "slug": "les1-sec2-f2",
+              "title": "Les1 Sec2 F2",
+              "order": 2,
+              "driveFileId": "1MJXJF7YBqeaDHPlArSPEpaMRAqtm2tT0"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-cac-loi-phat-am-thuong-gap",
+          "title": "Lesson 2 Các lỗi phát âm thường gặp",
+          "order": 2,
+          "driveFolderId": "1xFcMP5HKQ4GrlKMOMH4LnKdjsRN6Co7R",
+          "sections": [
+            {
+              "id": "1WmKd3_7lg0XfzMlHBfu4H1aSk-eQVBOg",
+              "slug": "les2-sec1-f2",
+              "title": "Les2 Sec1 F2",
+              "order": 1,
+              "driveFileId": "1WmKd3_7lg0XfzMlHBfu4H1aSk-eQVBOg"
+            },
+            {
+              "id": "1Dub8V_r8uIFo7nJg4UHroxwjOfeYEYko",
+              "slug": "les2-sec2-f3",
+              "title": "Les2 Sec2 F3",
+              "order": 2,
+              "driveFileId": "1Dub8V_r8uIFo7nJg4UHroxwjOfeYEYko"
+            },
+            {
+              "id": "1ooAxVb69b1qOIy1M2RZ8g0I8UUIZ7MLX",
+              "slug": "les2-sec3-f1",
+              "title": "Les2 Sec3 F1",
+              "order": 3,
+              "driveFileId": "1ooAxVb69b1qOIy1M2RZ8g0I8UUIZ7MLX"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-nguyen-am-don-phan-1",
+          "title": "Lesson 3 Nguyên âm đơn (phần 1)",
+          "order": 3,
+          "driveFolderId": "1cmT3N1-LBf1CM9YMdICdPgd_ypNyVOUa",
+          "sections": [
+            {
+              "id": "1TxMzj3eOkNpRkM7e3gNICpFJ2G6h_1P7",
+              "slug": "les3-sec1-f2",
+              "title": "Les3 Sec1 F2",
+              "order": 1,
+              "driveFileId": "1TxMzj3eOkNpRkM7e3gNICpFJ2G6h_1P7"
+            },
+            {
+              "id": "16U6en1gpvExMXPqm9APM1ctzQci3S8Mk",
+              "slug": "les3-sec2-f4",
+              "title": "Les3 Sec2 F4",
+              "order": 2,
+              "driveFileId": "16U6en1gpvExMXPqm9APM1ctzQci3S8Mk"
+            },
+            {
+              "id": "1ZQMPW9RVvc4u6Kwc2NLdBpycjd6q_zPs",
+              "slug": "les3-sec3-f3",
+              "title": "Les3 Sec3 F3",
+              "order": 3,
+              "driveFileId": "1ZQMPW9RVvc4u6Kwc2NLdBpycjd6q_zPs"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4-nguyen-am-don-phan-2",
+          "title": "Lesson 4 Nguyên âm đơn (phần 2)",
+          "order": 4,
+          "driveFolderId": "1VMTN3vZgJSt_xjVaQFElUTthLcreAioq",
+          "sections": [
+            {
+              "id": "1ZYEidyd99-tyaQ_tGqyGFnWoNRDAF6BF",
+              "slug": "les4-sec1-f1",
+              "title": "Les4 Sec1 F1",
+              "order": 1,
+              "driveFileId": "1ZYEidyd99-tyaQ_tGqyGFnWoNRDAF6BF"
+            },
+            {
+              "id": "1Md7JPe1nSJDuK5pS0bUAMxORMgLcsUp5",
+              "slug": "les4-sec2-f1",
+              "title": "Les4 Sec2 F1",
+              "order": 2,
+              "driveFileId": "1Md7JPe1nSJDuK5pS0bUAMxORMgLcsUp5"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-5-nguyen-am-don-phan-3",
+          "title": "Lesson 5 Nguyên âm đơn (phần 3)",
+          "order": 5,
+          "driveFolderId": "1fi1zpiHMHll-pQb3DDm4NmXqEwTpyrzJ",
+          "sections": [
+            {
+              "id": "1uBAL6EHRh53pJIG6HUqzavXZ_XK3tdIn",
+              "slug": "les5-sec1-f1",
+              "title": "Les5 Sec1 F1",
+              "order": 1,
+              "driveFileId": "1uBAL6EHRh53pJIG6HUqzavXZ_XK3tdIn"
+            },
+            {
+              "id": "15gAZnO3RlK4dSffO3hY9bTmL0ynQ-XnN",
+              "slug": "les5-sec2-f1-mp4-crdownload",
+              "title": "Les5 Sec2 F1.mp4.crdownload",
+              "order": 2,
+              "driveFileId": "15gAZnO3RlK4dSffO3hY9bTmL0ynQ-XnN"
+            },
+            {
+              "id": "1gmz2xH_z1BD1iGF4wrSxSaJKkSuOLo9I",
+              "slug": "les5-sec2-f1",
+              "title": "Les5 Sec2 F1",
+              "order": 2,
+              "driveFileId": "1gmz2xH_z1BD1iGF4wrSxSaJKkSuOLo9I"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6-nguyen-am-doi",
+          "title": "Lesson 6 Nguyên âm đôi",
+          "order": 6,
+          "driveFolderId": "1AH0-HYoPpXPOKxt9WVKDAu33-6BmMqC5",
+          "sections": [
+            {
+              "id": "1stgLb337xzXo0wD3UZF50I4ZqsBEZpbh",
+              "slug": "les6-sec1-f4",
+              "title": "Les6 Sec1 F4",
+              "order": 1,
+              "driveFileId": "1stgLb337xzXo0wD3UZF50I4ZqsBEZpbh"
+            },
+            {
+              "id": "1Klj3uzpBL08UrHbfFAa1nHNer5QD9gWF",
+              "slug": "les6-sec2-f2",
+              "title": "Les6 Sec2 F2",
+              "order": 2,
+              "driveFileId": "1Klj3uzpBL08UrHbfFAa1nHNer5QD9gWF"
+            },
+            {
+              "id": "1l-uzM95MdK6WFwC60TiC6A1sg7TKAES_",
+              "slug": "les6-sec3-f6",
+              "title": "Les6 Sec3 F6",
+              "order": 3,
+              "driveFileId": "1l-uzM95MdK6WFwC60TiC6A1sg7TKAES_"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7-tong-ket-am-nguyen-am",
+          "title": "Lesson 7 Tổng kết âm nguyên âm",
+          "order": 7,
+          "driveFolderId": "1VvpaFk344XyRwUrXKYkc61f7Yk_HoQrf",
+          "sections": [
+            {
+              "id": "1pRux9XvrZmzmmeoXRHQ_r91tFc894hqJ",
+              "slug": "les6-sec4-f6",
+              "title": "Les6 Sec4 F6",
+              "order": 4,
+              "driveFileId": "1pRux9XvrZmzmmeoXRHQ_r91tFc894hqJ"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-8-phu-am-phan-1",
+          "title": "Lesson 8 Phụ âm (phần 1)",
+          "order": 8,
+          "driveFolderId": "1X7lka7ec8__pX94OzWzrIfyUwnPq3m7Y",
+          "sections": [
+            {
+              "id": "10KwAYEgBgMo8PstWBg8cTFapsHGgOk2p",
+              "slug": "les7-sec1-f6",
+              "title": "Les7 Sec1 F6",
+              "order": 1,
+              "driveFileId": "10KwAYEgBgMo8PstWBg8cTFapsHGgOk2p"
+            },
+            {
+              "id": "1WoEoeAQUYyRdUS2cFoaaY4wfLJAAKIBP",
+              "slug": "les7-sec2-f6",
+              "title": "Les7 Sec2 F6",
+              "order": 2,
+              "driveFileId": "1WoEoeAQUYyRdUS2cFoaaY4wfLJAAKIBP"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-9-phu-am-phan-2",
+          "title": "Lesson 9 Phụ âm (phần 2)",
+          "order": 9,
+          "driveFolderId": "1W7a0swBg0LwqqAKNUkPtxxzfuOB0mCAO",
+          "sections": [
+            {
+              "id": "1yiPSzwkAQ4lDbedar2qVRc5j2WVj2A3h",
+              "slug": "les8-sec1-f5",
+              "title": "Les8 Sec1 F5",
+              "order": 1,
+              "driveFileId": "1yiPSzwkAQ4lDbedar2qVRc5j2WVj2A3h"
+            },
+            {
+              "id": "1M3GTRDEy5IQWukSFBC0A7j8yfZaU_fw-",
+              "slug": "les8-sec2-f4",
+              "title": "Les8 Sec2 F4",
+              "order": 2,
+              "driveFileId": "1M3GTRDEy5IQWukSFBC0A7j8yfZaU_fw-"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-10-phu-am-phan-3",
+          "title": "Lesson 10 Phụ âm (phần 3)",
+          "order": 10,
+          "driveFolderId": "14fRQmtoZXnCgqJpF-OWj9zl963VU5Kjv",
+          "sections": [
+            {
+              "id": "1_u2TXz9KjMAE1RPN6mAK92qPUwXW1rnN",
+              "slug": "les9-sec1-f2",
+              "title": "Les9 Sec1 F2",
+              "order": 1,
+              "driveFileId": "1_u2TXz9KjMAE1RPN6mAK92qPUwXW1rnN"
+            },
+            {
+              "id": "1KV6sFll5QvGrDvze_W0wmzwtWa-yTQWQ",
+              "slug": "les9-sec2-f1",
+              "title": "Les9 Sec2 F1",
+              "order": 2,
+              "driveFileId": "1KV6sFll5QvGrDvze_W0wmzwtWa-yTQWQ"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-11-am-cuoi",
+          "title": "Lesson 11 Âm cuối",
+          "order": 11,
+          "driveFolderId": "1eCmlId-MAqk-XFaoOd9mRARGCOeg6Ytb",
+          "sections": [
+            {
+              "id": "1s6kzCTPWobLiYXyHbXWuuSTvuUQ-HDu9",
+              "slug": "ha-trang-ielts-10-40-lesson-10-pronunciation-final",
+              "title": "Ha Trang IELTS 10-40 - Lesson 10 - Pronunciation final",
+              "order": 1,
+              "driveFileId": "1s6kzCTPWobLiYXyHbXWuuSTvuUQ-HDu9"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-12-trong-am",
+          "title": "Lesson 12 Trọng âm",
+          "order": 12,
+          "driveFolderId": "1JEkf-b2rEEWKEDZW-SDzWfn1eKhN5Wxm",
+          "sections": [
+            {
+              "id": "1u4g9vZjL6Xue0Zhx-JW_3CMKFgUkIOqD",
+              "slug": "les11-sec1-f1",
+              "title": "Les11 Sec1 F1",
+              "order": 1,
+              "driveFileId": "1u4g9vZjL6Xue0Zhx-JW_3CMKFgUkIOqD"
+            },
+            {
+              "id": "12mDkOn9oH-34K-VZjF8iLRUfpkQxuDgJ",
+              "slug": "les11-sec2-f1",
+              "title": "Les11 Sec2 F1",
+              "order": 2,
+              "driveFileId": "12mDkOn9oH-34K-VZjF8iLRUfpkQxuDgJ"
+            },
+            {
+              "id": "1dM8_i-mA8bYEEAC4-xIAj8irqXfRm_nc",
+              "slug": "les11-sec3-f1",
+              "title": "Les11 Sec3 F1",
+              "order": 3,
+              "driveFileId": "1dM8_i-mA8bYEEAC4-xIAj8irqXfRm_nc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "4-tu-vung-trung-cap",
+      "title": "4. Từ vựng trung cấp",
+      "order": 4,
+      "level": "trung-cap",
+      "skill": "tu-vung",
+      "driveFolderId": "1poB-ZfKqD2hXyPyzzzazOmxxD3B-N0mO",
+      "lessons": [
+        {
+          "slug": "lesson-1-ngoai-hinh",
+          "title": "Lesson 1 Ngoại hình",
+          "order": 1,
+          "driveFolderId": "1Y8vz972Uu72Ut7PkMoLIYXXHAJ8EW7Ma",
+          "sections": [
+            {
+              "id": "1hHCpB6opdplFHXABTxZyCH4Y9Xi1uWyc",
+              "slug": "tu-pham-46-vocab-lesson-1",
+              "title": "Tu Pham 46 - Vocab - Lesson 1",
+              "order": 1,
+              "driveFileId": "1hHCpB6opdplFHXABTxZyCH4Y9Xi1uWyc"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-tinh-cach-va-moi-quan-he-xa-hoi",
+          "title": "Lesson 2 Tính cách và mối quan hệ xã hội",
+          "order": 2,
+          "driveFolderId": "1zm-9lOZlrrq73uVzWE_tuflwtLFrfsgV",
+          "sections": [
+            {
+              "id": "1Vx_8v5YAc5a6Vq00TyXuMvRimb_2T0ma",
+              "slug": "tu-pham-46-vocab-lesson-2",
+              "title": "Tu Pham 46 - Vocab - Lesson 2",
+              "order": 1,
+              "driveFileId": "1Vx_8v5YAc5a6Vq00TyXuMvRimb_2T0ma"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-su-kien-le-ki-niem",
+          "title": "Lesson 3 Sự kiện, lễ kỉ niệm",
+          "order": 3,
+          "driveFolderId": "1G3walY0lApM4cn4VKTyljC4sw-buOwvc",
+          "sections": [
+            {
+              "id": "1MS9gmEEFCNU1-P9cGZVCdrEiabofXBoX",
+              "slug": "tu-pham-46-vocab-lesson-3-section-1",
+              "title": "Tu Pham 46 - Vocab - Lesson 3 - Section 1",
+              "order": 1,
+              "driveFileId": "1MS9gmEEFCNU1-P9cGZVCdrEiabofXBoX"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4-nha-cua",
+          "title": "Lesson 4 Nhà cửa",
+          "order": 4,
+          "driveFolderId": "1w8CvEFwgnIRhB1uYbhQvvdI-7af1OmQD",
+          "sections": []
+        },
+        {
+          "slug": "lesson-5-thoi-tiet-va-khi-hau",
+          "title": "Lesson 5 Thời tiết và khí hậu",
+          "order": 5,
+          "driveFolderId": "1eemaS_mXtiJNyp0ibFAGd-NW5bLlDGXp",
+          "sections": [
+            {
+              "id": "1_EIKsjrt5HlEoLmlFjf73zwJrp_yko22",
+              "slug": "les-5-sec-1-weather",
+              "title": "Les 5 Sec 1 WEATHER",
+              "order": 1,
+              "driveFileId": "1_EIKsjrt5HlEoLmlFjf73zwJrp_yko22"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6-cam-xuc-va-quan-diem",
+          "title": "Lesson 6 Cảm xúc và quan điểm",
+          "order": 6,
+          "driveFolderId": "1cYoteDbdA9RmMw7G7Ha8Q-FwFO_q65Fl",
+          "sections": [
+            {
+              "id": "1tFmlVMNLMZm4RBH8cfsT0B7eEaInACWA",
+              "slug": "tu-pham-46-vocab-lesson-6-section-1",
+              "title": "Tu Pham 46 - Vocab - Lesson 6 - Section 1",
+              "order": 1,
+              "driveFileId": "1tFmlVMNLMZm4RBH8cfsT0B7eEaInACWA"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7-vui-choi-giai-tri",
+          "title": "Lesson 7 Vui chơi giải trí",
+          "order": 7,
+          "driveFolderId": "1XTNkxwUbcSzTfEe3fkbhW5Fx6oCw-swq",
+          "sections": [
+            {
+              "id": "1JVgPITKnfS1WrL5qgHOnrHKNWqk0dR9P",
+              "slug": "tu-pham-46-vocab-lesson-7",
+              "title": "Tu Pham 46 - Vocab - Lesson 7",
+              "order": 1,
+              "driveFileId": "1JVgPITKnfS1WrL5qgHOnrHKNWqk0dR9P"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-8-mua-sam",
+          "title": "Lesson 8 Mua sắm",
+          "order": 8,
+          "driveFolderId": "1QqIwgTsQMFvnWe0775RNlN3m1xm7Bmpq",
+          "sections": [
+            {
+              "id": "1akIetWYqRtHu3f-KmRkokD2UZfTUoDY1",
+              "slug": "tu-pham-46-vocab-lesson-8",
+              "title": "Tu Pham 46 - Vocab - Lesson 8",
+              "order": 1,
+              "driveFileId": "1akIetWYqRtHu3f-KmRkokD2UZfTUoDY1"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-9-an-uong",
+          "title": "Lesson 9 Ăn uống",
+          "order": 9,
+          "driveFolderId": "1ZybKbKhUW1WZtHaMjr8X4-f8eouUJjA3",
+          "sections": [
+            {
+              "id": "1mCqS3QtorWJ-Va7R5DN-lg8tGp9BdvFM",
+              "slug": "tu-pham-46-vocab-lesson-9-mp4-crdownload",
+              "title": "Tu Pham 46 - Vocab - Lesson 9.mp4.crdownload",
+              "order": 1,
+              "driveFileId": "1mCqS3QtorWJ-Va7R5DN-lg8tGp9BdvFM"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-10-suc-khoe",
+          "title": "Lesson 10 Sức khỏe",
+          "order": 10,
+          "driveFolderId": "16y-VhlC0Lafl7M0MsZ46K_fHJWpMB4u9",
+          "sections": []
+        },
+        {
+          "slug": "lesson-11-nghe-thuat-va-the-thao",
+          "title": "Lesson 11 Nghệ thuật và thể thao",
+          "order": 11,
+          "driveFolderId": "1quWNYcN11Tiigwu9qC5mE6fVlvhZPBiN",
+          "sections": [
+            {
+              "id": "1qVRfBLiyVB8F-bYhvb5zSgRqlMnBoGW2",
+              "slug": "tu-pham-46-vocab-lesson-11",
+              "title": "Tu Pham 46 - Vocab - Lesson 11",
+              "order": 1,
+              "driveFileId": "1qVRfBLiyVB8F-bYhvb5zSgRqlMnBoGW2"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-12-giao-duc",
+          "title": "Lesson 12 Giáo dục",
+          "order": 12,
+          "driveFolderId": "1TRJsVY7LIahCotOxFXXlAFT9rSDAIRqY",
+          "sections": [
+            {
+              "id": "1wVkSL0h6R4sHi8GeCfSgwTkdTk0SKfme",
+              "slug": "tu-pham-46-vocab-lesson-12-can-xoa",
+              "title": "Tu Pham 46 - Vocab - Lesson 12 cần xóa",
+              "order": 1,
+              "driveFileId": "1wVkSL0h6R4sHi8GeCfSgwTkdTk0SKfme"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-13-cong-viec",
+          "title": "Lesson 13 Công việc",
+          "order": 13,
+          "driveFolderId": "1X62yg4drSaUi2RmoPu7uU0Z9xyHHZw4w",
+          "sections": [
+            {
+              "id": "1VG3vUCdwuCkFjSJqV2mlFHgeuWPFnyvi",
+              "slug": "tu-pham-46-vocab-lesson-13",
+              "title": "Tu Pham 46 - Vocab - Lesson 13",
+              "order": 1,
+              "driveFileId": "1VG3vUCdwuCkFjSJqV2mlFHgeuWPFnyvi"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-14-moi-truong-va-the-gioi-tu-nhien",
+          "title": "Lesson 14 Môi trường và thế giới tự nhiên",
+          "order": 14,
+          "driveFolderId": "1FRlUFmoWcaD0ag7uov2HKUKM8pCgjLjC",
+          "sections": [
+            {
+              "id": "1RzUvJnh_YxGQQc5vKKvcMgNgXg3hwXds",
+              "slug": "tu-pham-46-vocab-lesson-14",
+              "title": "Tu Pham 46 - Vocab - Lesson 14",
+              "order": 1,
+              "driveFileId": "1RzUvJnh_YxGQQc5vKKvcMgNgXg3hwXds"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-15-phim-va-truyen-thong",
+          "title": "Lesson 15 Phim và truyền thông",
+          "order": 15,
+          "driveFolderId": "1vHDmr9gg_Q1A0DNc7N_ZbNbb8xjHaI9s",
+          "sections": [
+            {
+              "id": "1OxSpUmek2YnUBDvHVPSfB5Lu__H452XC",
+              "slug": "tu-pham-46-vocab-lesson-15-section-1",
+              "title": "Tu Pham 46 - Vocab - Lesson 15 - Section 1",
+              "order": 1,
+              "driveFileId": "1OxSpUmek2YnUBDvHVPSfB5Lu__H452XC"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-16-dia-diem-noi-chon",
+          "title": "Lesson 16 Địa điểm, nơi chốn",
+          "order": 16,
+          "driveFolderId": "1EiKJU7h2l5Po9AdPpO3NMAL82BXvfWJo",
+          "sections": []
+        },
+        {
+          "slug": "lesson-17-phuong-tien-giao-thong",
+          "title": "Lesson 17 Phương tiện giao thông",
+          "order": 17,
+          "driveFolderId": "11nX2MgetBAkjEfTYaaLkfzOeXX5TSxsF",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "slug": "5-ngu-phap-trung-cap",
+      "title": "5. Ngữ pháp trung cấp",
+      "order": 5,
+      "level": "trung-cap",
+      "skill": "ngu-phap",
+      "driveFolderId": "1qXqDFLxQACiN-5rRdvwcJlWJJGpgoY5R",
+      "lessons": [
+        {
+          "slug": "lesson-1-so-sanh",
+          "title": "Lesson 1 So sánh",
+          "order": 1,
+          "driveFolderId": "1v-pyMgD53G-DXamZqqZ4Au011vO0p0Yg",
+          "sections": [
+            {
+              "id": "1ij1CcF6cwZ0-8oLOKRBVG5tfu6wh5emd",
+              "slug": "ha-trang-46-grammar-lesson-1-section-1",
+              "title": "Ha Trang 46 - Grammar - Lesson 1 - Section 1",
+              "order": 1,
+              "driveFileId": "1ij1CcF6cwZ0-8oLOKRBVG5tfu6wh5emd"
+            },
+            {
+              "id": "122sKuFIiSdTgKhzJTgxaGwEm519v5PEg",
+              "slug": "ha-trang-46-grammar-lesson-1-section-2",
+              "title": "Ha Trang 46 - Grammar - Lesson 1 - Section 2",
+              "order": 2,
+              "driveFileId": "122sKuFIiSdTgKhzJTgxaGwEm519v5PEg"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-thi-hien-tai",
+          "title": "Lesson 2 Thì hiện tại",
+          "order": 2,
+          "driveFolderId": "1-_FxG1tf5rT53Qb7zCChHkUzVVU4wRyL",
+          "sections": [
+            {
+              "id": "1Mx6mvc_TEifPMkATjKevhMP_SckR9oe0",
+              "slug": "ha-trang-46-grammar-lesson-2-section-1",
+              "title": "Ha Trang 46 - Grammar - Lesson 2 - Section 1",
+              "order": 1,
+              "driveFileId": "1Mx6mvc_TEifPMkATjKevhMP_SckR9oe0"
+            },
+            {
+              "id": "1vhz9Xu3nt-jAJqBkGkBbxFN7fUv5Ln2W",
+              "slug": "ha-trang-46-grammar-lesson-2-section-2",
+              "title": "Ha Trang 46 - Grammar - Lesson 2 - Section 2",
+              "order": 2,
+              "driveFileId": "1vhz9Xu3nt-jAJqBkGkBbxFN7fUv5Ln2W"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-thi-qua-khu",
+          "title": "Lesson 3 Thì quá khứ",
+          "order": 3,
+          "driveFolderId": "169clwA9wTCLQ11WxOgotUcu1qwgOZjBo",
+          "sections": [
+            {
+              "id": "1-6i75JF8cLUi0ztL4dYSuDFPN6YksS9l",
+              "slug": "ha-trang-46-grammar-lesson-3-section-1",
+              "title": "Ha Trang 46 - Grammar - Lesson 3 - Section 1",
+              "order": 1,
+              "driveFileId": "1-6i75JF8cLUi0ztL4dYSuDFPN6YksS9l"
+            },
+            {
+              "id": "1f1Eci1yC_5l9TraKaenXh53GSUTogner",
+              "slug": "ha-trang-46-grammar-lesson-3-section-2",
+              "title": "Ha Trang 46 - Grammar - Lesson 3 - Section 2",
+              "order": 2,
+              "driveFileId": "1f1Eci1yC_5l9TraKaenXh53GSUTogner"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4-mind-maps-1",
+          "title": "Lesson 4 Mind maps 1",
+          "order": 4,
+          "driveFolderId": "1J74VwI1ZBIxqvgGDWm6gEdxhBvTLTUHv",
+          "sections": []
+        },
+        {
+          "slug": "lesson-5-mao-tu-a-an-the",
+          "title": "Lesson 5 Mạo từ a.an.the",
+          "order": 5,
+          "driveFolderId": "1aorXRmwp5F1w5JWT9jpePygSmDTS505b",
+          "sections": [
+            {
+              "id": "1T9KonBkHyzoTtEvg8rw7QIecyDUHk1He",
+              "slug": "ha-trang-46-grammar-lesson-4",
+              "title": "Ha Trang 46 - Grammar- Lesson 4",
+              "order": 1,
+              "driveFileId": "1T9KonBkHyzoTtEvg8rw7QIecyDUHk1He"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6-dong-tu-khuyet-thieu",
+          "title": "Lesson 6 Động từ khuyết thiếu",
+          "order": 6,
+          "driveFolderId": "1liqZJzBBMabwmx9asmv0HwerFPaki7vg",
+          "sections": [
+            {
+              "id": "1uYNb8hMHVe3j8xI0N8IF21wZe5O3KMQL",
+              "slug": "ha-trang-46-grammar-lesson-5",
+              "title": "Ha Trang 46 - Grammar - Lesson 5",
+              "order": 1,
+              "driveFileId": "1uYNb8hMHVe3j8xI0N8IF21wZe5O3KMQL"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7-gioi-tu",
+          "title": "Lesson 7 Giới từ",
+          "order": 7,
+          "driveFolderId": "1qylaPRnnXgXpwfnBWN9dahOOQ7H_i9LH",
+          "sections": [
+            {
+              "id": "1HDJJeM8mQqa-7_jCiOcsVl6PlCrjDycN",
+              "slug": "ha-trang-46-lesson-6-section-1",
+              "title": "Ha Trang 46 - Lesson 6 - Section 1",
+              "order": 1,
+              "driveFileId": "1HDJJeM8mQqa-7_jCiOcsVl6PlCrjDycN"
+            },
+            {
+              "id": "1CNIV3ohrXeLnpR4iH3hUTNbGAWEJYiwb",
+              "slug": "ha-trang-46-lesson-6-section-2",
+              "title": "Ha Trang 46 - Lesson 6 - Section 2",
+              "order": 2,
+              "driveFileId": "1CNIV3ohrXeLnpR4iH3hUTNbGAWEJYiwb"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-8-mind-maps-2",
+          "title": "Lesson 8 Mind maps 2",
+          "order": 8,
+          "driveFolderId": "1b42U5mq-iW-2dIue5QTvCvHkeBxEWce8",
+          "sections": []
+        },
+        {
+          "slug": "lesson-9-cau-bi-dong",
+          "title": "Lesson 9 Câu bị động",
+          "order": 9,
+          "driveFolderId": "11h_YdOsP6yyIvakEi9L7GjPqVXbT6iLC",
+          "sections": [
+            {
+              "id": "1FqN3aWDR-OutI2uY3V3ZHE-oJ5jDy6CB",
+              "slug": "lesson-7-passive-voice-gram-4-6-sua1",
+              "title": "Lesson 7_Passive voice (Gram 4-6) SUA1",
+              "order": 1,
+              "driveFileId": "1FqN3aWDR-OutI2uY3V3ZHE-oJ5jDy6CB"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-10-cau-tuong-thuat",
+          "title": "Lesson 10 Câu tường thuật",
+          "order": 10,
+          "driveFolderId": "1yFI6X5F6x7qvJSp3YmlOMZFDHmQeiwwh",
+          "sections": [
+            {
+              "id": "1nH-Vt-UFSu1p--V-N0SQRI2bFzy1xZ04",
+              "slug": "ha-trang-grammar46-les8-sec1",
+              "title": "Hà Trang_Grammar46_LES8 SEC1",
+              "order": 1,
+              "driveFileId": "1nH-Vt-UFSu1p--V-N0SQRI2bFzy1xZ04"
+            },
+            {
+              "id": "1_UCegQ_K6vZLf6HvchRwW4-uHegIvm9h",
+              "slug": "ha-trang-grammar46-les8-sec2",
+              "title": "_Hà Trang_Grammar46_LES8 SEC2",
+              "order": 2,
+              "driveFileId": "1_UCegQ_K6vZLf6HvchRwW4-uHegIvm9h"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-11-menh-de-quan-he",
+          "title": "Lesson 11 Mệnh đề quan hệ",
+          "order": 11,
+          "driveFolderId": "16qqSHQ1OZfTDZptIuIqNNAknIWhMVrOq",
+          "sections": [
+            {
+              "id": "1X3WkT-d04gpvGGQ0KYMX1TEksy8HqTGh",
+              "slug": "ha-trang-ielts-40-60-lesson-9-section-1-grammar-fix-2",
+              "title": "HA TRANG IELTS 40-60 - Lesson 9 - Section 1 - Grammar FIX 2",
+              "order": 1,
+              "driveFileId": "1X3WkT-d04gpvGGQ0KYMX1TEksy8HqTGh"
+            },
+            {
+              "id": "19oWvZc6AXo74TWL_dhPByqmhkVPH_DEs",
+              "slug": "ielts-40-60-lesson-9-section-2-grammar-fix-1",
+              "title": "IELTS 40-60 - Lesson 9 - Section 2 - Grammar fix 1",
+              "order": 2,
+              "driveFileId": "19oWvZc6AXo74TWL_dhPByqmhkVPH_DEs"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-12-mind-maps-3",
+          "title": "Lesson 12 Mind maps 3",
+          "order": 12,
+          "driveFolderId": "1UNyyDNioarM8IKQVUger5p6JUlfXB0e7",
+          "sections": []
+        },
+        {
+          "slug": "lesson-13-tu-noi",
+          "title": "Lesson 13 Từ nối",
+          "order": 13,
+          "driveFolderId": "1Q3OL6pIumMgILbWR3pty49Y3vQHF2-48",
+          "sections": [
+            {
+              "id": "1kQIf7C2W_uz2f2Tvu_qzGgf7i-C1Kp6s",
+              "slug": "co-ha-trang-lesson-10-grammar-ielts-40-60",
+              "title": "Cô Hà Trang Lesson 10 - Grammar IELTS 40- 60",
+              "order": 1,
+              "driveFileId": "1kQIf7C2W_uz2f2Tvu_qzGgf7i-C1Kp6s"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-14-cau-dieu-kien-loai-1",
+          "title": "Lesson 14 Câu điều kiện loại 1",
+          "order": 14,
+          "driveFolderId": "1KiZ2JZ56BbmPJ5MAsXPGgudh3Ck8_LBp",
+          "sections": [
+            {
+              "id": "1lvrT1yX9H1CMgBWdJC-LWOEIihlTdbHr",
+              "slug": "ha-trang-grammar46-les11-sec1-sua2",
+              "title": "Hà Trang_Grammar46_les11_sec1_sửa2",
+              "order": 1,
+              "driveFileId": "1lvrT1yX9H1CMgBWdJC-LWOEIihlTdbHr"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-15-mind-maps-4",
+          "title": "Lesson 15 Mind maps 4",
+          "order": 15,
+          "driveFolderId": "1vMr_0d48YeV496CunZiV3hLOqupljW2c",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "slug": "6-phat-am-trung-cap",
+      "title": "6. Phát âm trung cấp",
+      "order": 6,
+      "level": "trung-cap",
+      "skill": "phat-am",
+      "driveFolderId": "1I4Q10_mwQdRaengAKNZItfaweHRypHP7",
+      "lessons": [
+        {
+          "slug": "lesson-1-chunking",
+          "title": "Lesson 1 Chunking",
+          "order": 1,
+          "driveFolderId": "1s_vVC4QcwUL9PmvXW90NVd-aIKiUFecN",
+          "sections": [
+            {
+              "id": "141j-Z4JtctFlRQURDnaZ8upE68z8Tl2a",
+              "slug": "viet-vu-46-pronunciation-lesson-1-section-1",
+              "title": "Viet vu 46 - Pronunciation - Lesson 1 - Section 1",
+              "order": 1,
+              "driveFileId": "141j-Z4JtctFlRQURDnaZ8upE68z8Tl2a"
+            },
+            {
+              "id": "194P2kCHkq-xkwLMZ6VmmpZXJLMFNhTga",
+              "slug": "viet-vu-46-pronunciation-lesson-1-section-2",
+              "title": "Viet Vu 46 - Pronunciation - Lesson 1 - Section 2",
+              "order": 2,
+              "driveFileId": "194P2kCHkq-xkwLMZ6VmmpZXJLMFNhTga"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-noi-am",
+          "title": "Lesson 2 Nối âm",
+          "order": 2,
+          "driveFolderId": "1hHqNUJNJ9yjMHnHZaErLa6TC4jNMe4BF",
+          "sections": [
+            {
+              "id": "1pdK6jZtR75rpv7Anc96wRB0UBluftaTf",
+              "slug": "viet-vu-46-pronunciation-lesson-2-section-1",
+              "title": "Viet Vu 46 - Pronunciation - Lesson 2 - Section 1",
+              "order": 1,
+              "driveFileId": "1pdK6jZtR75rpv7Anc96wRB0UBluftaTf"
+            },
+            {
+              "id": "1HHg4LSetyytp-d149J0ZwbIxnQRoqPVm",
+              "slug": "viet-vu-46-pronunciation-lesson-2-section-2",
+              "title": "Viet Vu 46 - Pronunciation - Lesson 2 - Section 2",
+              "order": 2,
+              "driveFileId": "1HHg4LSetyytp-d149J0ZwbIxnQRoqPVm"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-trong-am-cau",
+          "title": "Lesson 3 Trọng âm câu",
+          "order": 3,
+          "driveFolderId": "1Gza-iBE6zxuvPxuq8vIK1Fyo3oF3qzTr",
+          "sections": [
+            {
+              "id": "1T_KsAlt-zbatJSpa1eVFOoPFmMI9Ih1m",
+              "slug": "viet-vu-46-pronunciation-lesson-3-section-1",
+              "title": "Viet Vu 46 - Pronunciation - Lesson 3 - Section 1",
+              "order": 1,
+              "driveFileId": "1T_KsAlt-zbatJSpa1eVFOoPFmMI9Ih1m"
+            },
+            {
+              "id": "1LfN5Wu-lO1HSD1otxWM12A8dupjDI_3y",
+              "slug": "viet-vu-46-pronunciation-lesson-3-section-2",
+              "title": "Viet Vu 46 - Pronunciation - Lesson 3 - Section 2",
+              "order": 2,
+              "driveFileId": "1LfN5Wu-lO1HSD1otxWM12A8dupjDI_3y"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4-ngu-dieu",
+          "title": "Lesson 4 Ngữ điệu",
+          "order": 4,
+          "driveFolderId": "1E1aF09cpziQXgj-42g35X3V63N6NPuG1",
+          "sections": [
+            {
+              "id": "1l4y7Gy3hVGdr4R-bJMsC75nkEcLlbaHw",
+              "slug": "viet-vu-46-pronunciation-lesson-4-section-1",
+              "title": "Viet Vu 46 - Pronunciation - Lesson 4 - Section 1",
+              "order": 1,
+              "driveFileId": "1l4y7Gy3hVGdr4R-bJMsC75nkEcLlbaHw"
+            },
+            {
+              "id": "1YzV45HVT8OmytrdjpGZlG6QSp4gnjuHI",
+              "slug": "viet-vu-46-pronunciation-lesson-4-section-2",
+              "title": "Viet Vu 46 - Pronunciation - Lesson 4 - Section 2",
+              "order": 2,
+              "driveFileId": "1YzV45HVT8OmytrdjpGZlG6QSp4gnjuHI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "7-tu-vung-nang-cao",
+      "title": "7. Từ vựng nâng cao",
+      "order": 7,
+      "level": "nang-cao",
+      "skill": "tu-vung",
+      "driveFolderId": "1xzkyzAhqtsHXQSw-xaw_vCkFXK3S4PLs",
+      "lessons": [
+        {
+          "slug": "lesson-1-7-phuong-phap-hoc-tu-vung-hieu-qua",
+          "title": "Lesson 1 7 phương pháp học từ vựng hiệu quả",
+          "order": 1,
+          "driveFolderId": "1j6pYBeeela0OSkKnsW63jrFLjO5JaL9_",
+          "sections": [
+            {
+              "id": "1QvQo_TVu4uRZZ0Gqhr_Juohq_g0SIOaK",
+              "slug": "ha-trang-vocab-67-lesson-1-section-1",
+              "title": "Ha Trang - Vocab 67 - Lesson 1 - Section 1",
+              "order": 1,
+              "driveFileId": "1QvQo_TVu4uRZZ0Gqhr_Juohq_g0SIOaK"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-tu-noi",
+          "title": "Lesson 2 Từ nối",
+          "order": 2,
+          "driveFolderId": "1uyHuP7oFheyPgOeEhRzLhzfgHbRo7rT0",
+          "sections": [
+            {
+              "id": "1-gfI1FwIqgAQh4-QbWoolqaNCMxfETmn",
+              "slug": "viet-vu-vocab-67-lesson-2-section-1",
+              "title": "Viết Vũ - Vocab 67 - Lesson 2 - Section 1",
+              "order": 1,
+              "driveFileId": "1-gfI1FwIqgAQh4-QbWoolqaNCMxfETmn"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-thoi-gian",
+          "title": "Lesson 3 Thời gian",
+          "order": 3,
+          "driveFolderId": "1H0Tb9M8q30jX7Ma4rg6Vhjb7Uyxng6AI",
+          "sections": []
+        },
+        {
+          "slug": "lesson-4-co-the-con-nguoi",
+          "title": "Lesson 4 Cơ thể con người",
+          "order": 4,
+          "driveFolderId": "1OwwfUdWA5h4ZSXwbE4EGYIRTsjMf14bY",
+          "sections": [
+            {
+              "id": "16o1SvVt71kXuSREh7qrqN1s7MoQizlwO",
+              "slug": "viet-vu-vocab-67-lesson-4-section-1",
+              "title": "Viết Vũ - Vocab 67 - Lesson 4 - Section 1",
+              "order": 1,
+              "driveFileId": "16o1SvVt71kXuSREh7qrqN1s7MoQizlwO"
+            },
+            {
+              "id": "1pn_7dFPfiHo2MAhS8ywlTl-0BFaVAB_N",
+              "slug": "viet-vu-vocab-67-lesson-4-section-3",
+              "title": "Viết Vũ - Vocab 67 - Lesson 4 - Section 3",
+              "order": 3,
+              "driveFileId": "1pn_7dFPfiHo2MAhS8ywlTl-0BFaVAB_N"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-5-cam-xuc-va-quan-diem",
+          "title": "Lesson 5 Cảm xúc và quan điểm",
+          "order": 5,
+          "driveFolderId": "1XYIwTcqxC61G2Pc9YP_6YgIyA-uTfqls",
+          "sections": [
+            {
+              "id": "1d-rjsqIlMjo2G-nkWkuEqxacoMImJTuz",
+              "slug": "viet-vu-vocab-67-lesson-5-section-5",
+              "title": "Viết Vũ - Vocab 67 - Lesson 5 - Section 5",
+              "order": 5,
+              "driveFileId": "1d-rjsqIlMjo2G-nkWkuEqxacoMImJTuz"
+            },
+            {
+              "id": "1hzCrGFjoy51DIGCwBx93OGWMco5w7NOf",
+              "slug": "viet-vu-vocab-67-lesson-5-section-9",
+              "title": "Viết Vũ - Vocab 67 - Lesson 5 - Section 9",
+              "order": 9,
+              "driveFileId": "1hzCrGFjoy51DIGCwBx93OGWMco5w7NOf"
+            },
+            {
+              "id": "169aVyWdX6x4k7J5rmkRu8R3up_JCYDHL",
+              "slug": "viet-vu-vocab-67-lesson-5-section-13",
+              "title": "Viết Vũ - Vocab 67 - Lesson 5 - Section 13",
+              "order": 13,
+              "driveFileId": "169aVyWdX6x4k7J5rmkRu8R3up_JCYDHL"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6-moi-quan-he-trong-cuoc-song",
+          "title": "Lesson 6 Mối quan hệ trong cuộc sống",
+          "order": 6,
+          "driveFolderId": "1m3EHcHmMvBW_wnwH8703LHaCZ0bC4sV-",
+          "sections": [
+            {
+              "id": "1rGIoePTPIrpryqaMwooh1mfWHY2Qv1TG",
+              "slug": "ha-trang-vocabulary-67-les-5-sec-1",
+              "title": "Hà Trang - Vocabulary 67 - Les 5 - Sec 1",
+              "order": 1,
+              "driveFileId": "1rGIoePTPIrpryqaMwooh1mfWHY2Qv1TG"
+            },
+            {
+              "id": "1GBd8UUZlbl286QYCb7Avm9ZGCRi1evZk",
+              "slug": "ha-trang-vocabulary-6-7-less5-sec2",
+              "title": "Ha Trang Vocabulary 6-7 Less5 sec2",
+              "order": 2,
+              "driveFileId": "1GBd8UUZlbl286QYCb7Avm9ZGCRi1evZk"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7-an-uong",
+          "title": "Lesson 7 Ăn uống",
+          "order": 7,
+          "driveFolderId": "1vQuvB--eru6ZuBgJyjBhHKB80XgpiAZa",
+          "sections": [
+            {
+              "id": "1gMvtiP3qQnUAsfkAM6cUR6lbC_I0qBAp",
+              "slug": "ha-trang-vocab-67-les-6-sec-2",
+              "title": "Hà Trang - Vocab 67 - Les 6 - Sec 2",
+              "order": 2,
+              "driveFileId": "1gMvtiP3qQnUAsfkAM6cUR6lbC_I0qBAp"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-8-giai-tri",
+          "title": "Lesson 8 Giải trí",
+          "order": 8,
+          "driveFolderId": "1-1VnE4lfcqcCqloAWLHXXvLgHC1IXZLk",
+          "sections": [
+            {
+              "id": "1Q9JDdl3Zs3GSoduuVj6DuXjuPZTeRsiL",
+              "slug": "viet-vu-vocab-67-lesson-6-section-4",
+              "title": "Viết Vũ - Vocab 67 - Lesson 6 - Section 4",
+              "order": 4,
+              "driveFileId": "1Q9JDdl3Zs3GSoduuVj6DuXjuPZTeRsiL"
+            },
+            {
+              "id": "14-Xk7SpLmedYTz825B44Wyc5QonyB5Ye",
+              "slug": "ha-trang-67-vocab-lesson-6-section-7",
+              "title": "Ha Trang 67 - Vocab - Lesson 6 - Section 7",
+              "order": 7,
+              "driveFileId": "14-Xk7SpLmedYTz825B44Wyc5QonyB5Ye"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-9-van-hoa-va-du-lich",
+          "title": "Lesson 9 Văn hoá và du lịch",
+          "order": 9,
+          "driveFolderId": "1kG-BkfKR3a3QUcXT_BDueyjWB3trTG5a",
+          "sections": [
+            {
+              "id": "1KB3Lm6kF9LRsy1G8dopaQcL6gq88ozpU",
+              "slug": "viet-vu-vocab-67-lesson-6-section-11",
+              "title": "Viết Vũ - Vocab 67 - Lesson 6 - Section 11",
+              "order": 11,
+              "driveFileId": "1KB3Lm6kF9LRsy1G8dopaQcL6gq88ozpU"
+            },
+            {
+              "id": "1rsjGZFVU4SE0KEBBsLR7kTeL0zC5KhIF",
+              "slug": "viet-vu-vocab-67-lesson-6-section-13",
+              "title": "Viết Vũ - Vocab 67 - Lesson 6 - Section 13",
+              "order": 13,
+              "driveFileId": "1rsjGZFVU4SE0KEBBsLR7kTeL0zC5KhIF"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-10-nha-cua-va-xay-dung",
+          "title": "Lesson 10 Nhà cửa và xây dựng",
+          "order": 10,
+          "driveFolderId": "10lZVz5oQ-n9Fbej2BPK0v46qRaULFB2K",
+          "sections": [
+            {
+              "id": "1Bh3xfV04CcJNMtzMQ3grPJ_EtDbeAX3o",
+              "slug": "viet-vu-vocab-67-lesson-7-section-3",
+              "title": "Viết Vũ - Vocab 67 - Lesson 7 - Section 3",
+              "order": 3,
+              "driveFileId": "1Bh3xfV04CcJNMtzMQ3grPJ_EtDbeAX3o"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-11-truyen-thong-va-xa-hoi",
+          "title": "Lesson 11 Truyền thông và xã hội",
+          "order": 11,
+          "driveFolderId": "1xXL88laX8MDwgKIFQy2ot2Y3B8BQ4TTv",
+          "sections": [
+            {
+              "id": "14ZXzVWqjgyDlzABPEhjtdUdf4e5InFhv",
+              "slug": "viet-vu-vocab-67-lesson-8-section-8",
+              "title": "Viết Vũ - Vocab 67 - Lesson 8 - Section 8",
+              "order": 8,
+              "driveFileId": "14ZXzVWqjgyDlzABPEhjtdUdf4e5InFhv"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-12-chinh-tri-va-chien-tranh",
+          "title": "Lesson 12 Chính trị và chiến tranh",
+          "order": 12,
+          "driveFolderId": "1lX1_kMiKWInE9gMCV0DCE2H1EkU6QHCm",
+          "sections": [
+            {
+              "id": "1JAWTjhfa7MximJnYrZqkiSvzDtXHugda",
+              "slug": "viet-vu-vocab-67-lesson-8-section-13",
+              "title": "Viết Vũ - Vocab 67 - Lesson 8 - Section 13",
+              "order": 13,
+              "driveFileId": "1JAWTjhfa7MximJnYrZqkiSvzDtXHugda"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-13-toi-ac-va-hinh-phat",
+          "title": "Lesson 13 Tội ác và hình phạt",
+          "order": 13,
+          "driveFolderId": "1SHlHbtAH-ZgVn0K9IZ7YunyQfC90-0w4",
+          "sections": [
+            {
+              "id": "1GkND36yi59RTuDemK4x6N0ihsssd1Jc7",
+              "slug": "section-1-toi-ac-va-hinh-phat-1",
+              "title": "Section 1 Tội ác và hình phạt (1)",
+              "order": 1,
+              "driveFileId": "1GkND36yi59RTuDemK4x6N0ihsssd1Jc7"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-14-giao-duc",
+          "title": "Lesson 14 Giáo dục",
+          "order": 14,
+          "driveFolderId": "1HwuEynLWYdWCOGO0NkrZ4r379j6WomPT",
+          "sections": [
+            {
+              "id": "1YE-gR3wRVHpVNWjNGKTgubL2H-2VrjXj",
+              "slug": "section-1-giao-duc-1",
+              "title": "Section 1 Giáo dục (1)",
+              "order": 1,
+              "driveFileId": "1YE-gR3wRVHpVNWjNGKTgubL2H-2VrjXj"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-15-moi-truong-va-cac-van-de-lien-quan",
+          "title": "Lesson 15 Môi trường và các vấn đề liên quan",
+          "order": 15,
+          "driveFolderId": "1gPwA2CJkTiRDlc1x5KyA1z0y4-gcKFuc",
+          "sections": [
+            {
+              "id": "1Ztk41GGxVP2dGhv3YlbkdiQIiB6yfig-",
+              "slug": "section-1-moi-truong-va-su-nong-len-toan-cau",
+              "title": "Section 1 Môi trường và sự nóng lên toàn cầu",
+              "order": 1,
+              "driveFileId": "1Ztk41GGxVP2dGhv3YlbkdiQIiB6yfig-"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-16-khoa-hoc-va-cong-nghe",
+          "title": "Lesson 16 Khoa học và công nghệ",
+          "order": 16,
+          "driveFolderId": "14Dltw4RT_uCrq2jbbrQeIzAdifLXkGsm",
+          "sections": [
+            {
+              "id": "1n8HOHyAvWHm7e5RQfdECTKq-uenP1r1T",
+              "slug": "viet-vu-vocab-67-lesson-11-section-5",
+              "title": "Viết Vũ - Vocab 67 - Lesson 11 - Section 5",
+              "order": 5,
+              "driveFileId": "1n8HOHyAvWHm7e5RQfdECTKq-uenP1r1T"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-17-nghe-nghiep-va-kinh-te",
+          "title": "Lesson 17 Nghề nghiệp và kinh tế",
+          "order": 17,
+          "driveFolderId": "1aqHE1sRP59mD_AMaTl_4BxXOw_Z8C9sT",
+          "sections": [
+            {
+              "id": "1RLB35zFNQVhN8w1yRehPN3swvvtXtKdd",
+              "slug": "viet-vu-vocab-67-lesson-12-section-1",
+              "title": "Viết Vũ - Vocab 67 - Lesson 12 - Section 1",
+              "order": 1,
+              "driveFileId": "1RLB35zFNQVhN8w1yRehPN3swvvtXtKdd"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-18-co-so-ha-tang",
+          "title": "Lesson 18 Cơ sở hạ tầng",
+          "order": 18,
+          "driveFolderId": "1UZM4Kk5iVMBU104rWRD8E5Ucw_5ImyR7",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "slug": "8-ngu-phap-nang-cao",
+      "title": "8. Ngữ pháp nâng cao",
+      "order": 8,
+      "level": "nang-cao",
+      "skill": "ngu-phap",
+      "driveFolderId": "1YJgIj0og1jsyUepxUGIDsyoPQShzM9X2",
+      "lessons": [
+        {
+          "slug": "lesson-1-thoi-hien-tai-hoan-thanh-tiep-dien",
+          "title": "Lesson 1 Thời hiện tại hoàn thành tiếp diễn",
+          "order": 1,
+          "driveFolderId": "16Uyuq09NrzHCT9TumsAaQmD-ivGB2AAH",
+          "sections": [
+            {
+              "id": "16CwLq9S4hUth5HoUJRH5hWJ_Li02KoUg",
+              "slug": "section-1-thoi-hien-tai-hoan-thanh-tiep-dien",
+              "title": "Section 1 Thời hiện tại hoàn thành tiếp diễn",
+              "order": 1,
+              "driveFileId": "16CwLq9S4hUth5HoUJRH5hWJ_Li02KoUg"
+            },
+            {
+              "id": "1z1oW-HIRy2AS5Yz86PTmCD21aaQLyZaC",
+              "slug": "section-2-phan-biet-thoi-hien-tai-hoan-thanh-va-thoi-hien-tai-hoan-thanh-tiep-dien",
+              "title": "Section 2 Phân biệt thời Hiện tại hoàn thành và thời Hiện tại hoàn thành tiếp diễn",
+              "order": 2,
+              "driveFileId": "1z1oW-HIRy2AS5Yz86PTmCD21aaQLyZaC"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-qua-khu-hoan-thanh-tiep-dien",
+          "title": "Lesson 2 Quá khứ hoàn thành tiếp diễn",
+          "order": 2,
+          "driveFolderId": "1zd_MFYX81BRCLN0-wJu5T89ACqNMun5y",
+          "sections": [
+            {
+              "id": "1wILyd83r6kZB4RQyKW8UjmIPhhkIhoCH",
+              "slug": "section-1-qua-khu-hoan-thanh-tiep-dien",
+              "title": "Section 1 Quá khứ hoàn thành tiếp diễn",
+              "order": 1,
+              "driveFileId": "1wILyd83r6kZB4RQyKW8UjmIPhhkIhoCH"
+            },
+            {
+              "id": "1ESHEKFX5BGZJZ5sz80wZHD8kZZRBE7GO",
+              "slug": "section-2-phan-biet-qua-khu-hoan-thanh-va-qua-khu-hoan-thanh-tiep-dien",
+              "title": "Section 2 Phân biệt Quá khứ hoàn thành và Quá khứ hoàn thành tiếp diễn",
+              "order": 2,
+              "driveFileId": "1ESHEKFX5BGZJZ5sz80wZHD8kZZRBE7GO"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3-tuong-lai-hoan-thanh",
+          "title": "Lesson 3 Tương lai hoàn thành",
+          "order": 3,
+          "driveFolderId": "1Ji5oTP0RdW-ihtc6YvNi9cON3Hm2_jZZ",
+          "sections": [
+            {
+              "id": "1_Oit2-FIJK0Juci1Fp1mS8TxQfwqQsZI",
+              "slug": "section-1-tuong-lai-hoan-thanh",
+              "title": "Section 1 Tương lai hoàn thành",
+              "order": 1,
+              "driveFileId": "1_Oit2-FIJK0Juci1Fp1mS8TxQfwqQsZI"
+            },
+            {
+              "id": "1BjqbBCSJd_LH30VyXaBeYNPXwAdglS3e",
+              "slug": "section-2-cac-cach-khac-de-dien-ta-hoat-dong-trong-tuong-lai",
+              "title": "Section 2 Các cách khác để diễn tả hoạt động trong tương lai",
+              "order": 2,
+              "driveFileId": "1BjqbBCSJd_LH30VyXaBeYNPXwAdglS3e"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4-mind-maps-1",
+          "title": "Lesson 4 Mind maps 1",
+          "order": 4,
+          "driveFolderId": "1Dl-HSbgx09oLaSMurF429J5P1wb236ma",
+          "sections": []
+        },
+        {
+          "slug": "lesson-5-cau-tuong-thuat",
+          "title": "Lesson 5 Câu tường thuật",
+          "order": 5,
+          "driveFolderId": "14_eBLDYWUm5xf0zmE0ikvvsN6eoOEZd0",
+          "sections": [
+            {
+              "id": "1jJckf9_Wr5w2rs3e5KtjEPhJDN9_4bKV",
+              "slug": "section-1-cau-bi-dong-voi-cac-dong-tu-tuong-thuat",
+              "title": "Section 1 Câu bị động với các động từ tường thuật",
+              "order": 1,
+              "driveFileId": "1jJckf9_Wr5w2rs3e5KtjEPhJDN9_4bKV"
+            },
+            {
+              "id": "1nM2B6u14bEIgWg_CQm5PpoINag9yokKt",
+              "slug": "section-2-cac-dong-tu-tuong-thuat-mang-tinh-menh-lenh-yeu-cau-hoac-goi-y",
+              "title": "Section 2 Các động từ tường thuật mang tính mệnh lệnh, yêu cầu hoặc gợi ý",
+              "order": 2,
+              "driveFileId": "1nM2B6u14bEIgWg_CQm5PpoINag9yokKt"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6-cau-dieu-kien",
+          "title": "Lesson 6 Câu điều kiện",
+          "order": 6,
+          "driveFolderId": "1e0mrQ4WowkjmEXtXdCLSHl2eVreKdLhI",
+          "sections": [
+            {
+              "id": "1Tindz_YLPXuSGqrLBqJnwV0fwLf2n_Av",
+              "slug": "section-1-cau-dieu-kien-loai-2",
+              "title": "Section 1 Câu điều kiện loại 2",
+              "order": 1,
+              "driveFileId": "1Tindz_YLPXuSGqrLBqJnwV0fwLf2n_Av"
+            },
+            {
+              "id": "1im4AjmSugDhbBmZ5rwKZgONijEXpKFvc",
+              "slug": "section-2-cau-dieu-kien-loai-3",
+              "title": "Section 2 Câu điều kiện loại 3",
+              "order": 2,
+              "driveFileId": "1im4AjmSugDhbBmZ5rwKZgONijEXpKFvc"
+            },
+            {
+              "id": "1AHzZxPivR65jFuX4BWnSOvEKBMc601m0",
+              "slug": "section-3-mot-so-cau-truc-dieu-kien-khac",
+              "title": "Section 3 Một số cấu trúc điều kiện khác",
+              "order": 3,
+              "driveFileId": "1AHzZxPivR65jFuX4BWnSOvEKBMc601m0"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7-menh-de-quan-he",
+          "title": "Lesson 7 Mệnh đề quan hệ",
+          "order": 7,
+          "driveFolderId": "14M1cdsAUoIVs4B9BIpxvelEZHXWpZD8_",
+          "sections": [
+            {
+              "id": "1E8FxmyfPWLVrGC0NTej6yB-PILpoaHyn",
+              "slug": "section-1-gioi-tu-trong-menh-de-quan-he",
+              "title": "Section 1 Giới từ trong mệnh đề quan hệ",
+              "order": 1,
+              "driveFileId": "1E8FxmyfPWLVrGC0NTej6yB-PILpoaHyn"
+            },
+            {
+              "id": "1xRt9TSqFmh2J7Ocl_rdhs9dLEgvGTFVi",
+              "slug": "section-2-menh-de-phan-tu",
+              "title": "Section 2 Mệnh đề phân từ",
+              "order": 2,
+              "driveFileId": "1xRt9TSqFmh2J7Ocl_rdhs9dLEgvGTFVi"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-8-mind-maps-2",
+          "title": "Lesson 8 Mind maps 2",
+          "order": 8,
+          "driveFolderId": "1X5JY2gqQCD49EECYJbE0JECoXxkTD7Ya",
+          "sections": []
+        },
+        {
+          "slug": "lesson-9-cau-truc-song-song",
+          "title": "Lesson 9 Cấu trúc song song",
+          "order": 9,
+          "driveFolderId": "1XQjshwsg6lyo-5Bk2Foc-xU252_mMoDu",
+          "sections": [
+            {
+              "id": "1GXgjAXNzoz5UxeulMAXmml0Bx1RhVsM7",
+              "slug": "section-1-cau-truc-song-song",
+              "title": "Section 1 Cấu trúc song song",
+              "order": 1,
+              "driveFileId": "1GXgjAXNzoz5UxeulMAXmml0Bx1RhVsM7"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-10-su-hoa-hop-giua-chu-ngu-va-dong-tu",
+          "title": "Lesson 10 Sự hoà hợp giữa chủ ngữ và động từ",
+          "order": 10,
+          "driveFolderId": "1prqLfagYNL4gEBLIjO1yGpxPDOTrrKna",
+          "sections": [
+            {
+              "id": "1xpEFGNM-t5-YTxnPbAo1e4s0U0e5hOPa",
+              "slug": "section-1-su-hoa-hop-giua-chu-ngu-va-dong-tu",
+              "title": "Section 1  Sự hoà hợp giữa chủ ngữ và động từ",
+              "order": 1,
+              "driveFileId": "1xpEFGNM-t5-YTxnPbAo1e4s0U0e5hOPa"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-12-menh-de-danh-tu",
+          "title": "Lesson 12 Mệnh đề danh từ",
+          "order": 12,
+          "driveFolderId": "1qmONDO3hw3BNkqxI47d6GarRPtjTo8dZ",
+          "sections": [
+            {
+              "id": "1zCfDpI3Jj8q1GlxOmnl7DeeyXCUunFeY",
+              "slug": "section-1-menh-de-danh-tu",
+              "title": "Section 1  Mệnh đề danh từ",
+              "order": 1,
+              "driveFileId": "1zCfDpI3Jj8q1GlxOmnl7DeeyXCUunFeY"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-13-trang-tu-va-menh-de-trang-ngu",
+          "title": "Lesson 13 Trạng từ và mệnh đề trạng ngữ",
+          "order": 13,
+          "driveFolderId": "1dVwBDQBhZ0JUhW6dkddsl0QSvMFRYMPy",
+          "sections": [
+            {
+              "id": "1-a3iA1i7xj9nHA8DhAJAZvi00PITXvOH",
+              "slug": "section-1-trang-tu",
+              "title": "Section 1 Trạng từ",
+              "order": 1,
+              "driveFileId": "1-a3iA1i7xj9nHA8DhAJAZvi00PITXvOH"
+            },
+            {
+              "id": "1LwJYzv6hVZoNgzpndhUx-c4rsljV6rO3",
+              "slug": "section-2-menh-de-trang-ngu",
+              "title": "Section 2 Mệnh đề trạng ngữ",
+              "order": 2,
+              "driveFileId": "1LwJYzv6hVZoNgzpndhUx-c4rsljV6rO3"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-14-tinh-tu-phan-cap-va-khong-phan-cap",
+          "title": "Lesson 14 Tính từ phân cấp và không phân cấp",
+          "order": 14,
+          "driveFolderId": "1hRUn9YMSC0kEmzjCbE2PG4Iq0RnFvlRl",
+          "sections": [
+            {
+              "id": "12xXPCHdkhFkVmiE7wjdaAGzqTsem49-p",
+              "slug": "section-1-tinh-tu-phan-cap-va-khong-phan-cap",
+              "title": "Section 1 Tính từ phân cấp và không phân cấp",
+              "order": 1,
+              "driveFileId": "12xXPCHdkhFkVmiE7wjdaAGzqTsem49-p"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-15-mind-maps-4",
+          "title": "Lesson 15 Mind maps 4",
+          "order": 15,
+          "driveFolderId": "1bLVmSupGSftdq9qu9pEujzarzrXmukgU",
+          "sections": []
+        },
+        {
+          "slug": "lesson-16-gioi-tu",
+          "title": "Lesson 16 Giới từ",
+          "order": 16,
+          "driveFolderId": "1qf1yLOV2lceLsPuRZ1uHaYwTcEzsYQMe",
+          "sections": [
+            {
+              "id": "1e3u256FofAhmGlmBQisn2npDZg6WRa_P",
+              "slug": "section-1-gioi-tu",
+              "title": "SECTION 1  Giới từ",
+              "order": 1,
+              "driveFileId": "1e3u256FofAhmGlmBQisn2npDZg6WRa_P"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-17-nhung-loi-pho-bien-khi-viet-cau",
+          "title": "Lesson 17 Những lỗi phổ biến khi viết câu",
+          "order": 17,
+          "driveFolderId": "1NWvXSDFwdWPPXHx_64ZVSPuAUSCM2Gdy",
+          "sections": [
+            {
+              "id": "1nagd2C0zgMrL_QEt6MlvbzLOc8Ks2rp6",
+              "slug": "section-1-nhung-loi-pho-bien-khi-viet-cau",
+              "title": "Section 1  Những lỗi phổ biến khi viết câu",
+              "order": 1,
+              "driveFileId": "1nagd2C0zgMrL_QEt6MlvbzLOc8Ks2rp6"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-18-mind-maps-5",
+          "title": "Lesson 18 Mind maps 5",
+          "order": 18,
+          "driveFolderId": "1qF-J-klKqr-qaBOFON_snSBjwuLuobZ5",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "slug": "9-phat-am-nang-cao",
+      "title": "9. PHÁT ÂM NÂNG CAO",
+      "order": 9,
+      "level": "nang-cao",
+      "skill": "phat-am",
+      "driveFolderId": "1mYNAH4FeZOXm-Lmg-nLYb4htE5j_a-rx",
+      "lessons": [
+        {
+          "slug": "lesson-1-ngu-dieu-nang-cao",
+          "title": "Lesson 1 Ngữ điệu nâng cao",
+          "order": 1,
+          "driveFolderId": "1V5t6EEKhGSOzhp2SUj-ppNLtmHLfMf8s",
+          "sections": [
+            {
+              "id": "15rgZpfXHacjH46W9IRIV1g3RvIWX6RP0",
+              "slug": "ngu-dieu-nang-cao",
+              "title": "Ngữ điệu nâng cao",
+              "order": 1,
+              "driveFileId": "15rgZpfXHacjH46W9IRIV1g3RvIWX6RP0"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2-noi-am-nang-cao",
+          "title": "Lesson 2 Nối âm nâng cao",
+          "order": 2,
+          "driveFolderId": "1_enluHR0c0k0ER42ONs97nO5z6BeYSgI",
+          "sections": [
+            {
+              "id": "1GUd3TSnXTNDSoRR_PZ6aR8hXDP_uMOPh",
+              "slug": "noi-am-nang-cao",
+              "title": "Nối âm nâng cao",
+              "order": 1,
+              "driveFileId": "1GUd3TSnXTNDSoRR_PZ6aR8hXDP_uMOPh"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
