@@ -43,12 +43,6 @@ export default async function SectionPage({
   const exerciseSet = getExercisesForLesson(categorySlug, lessonSlug);
   const isLastSection = !next;
 
-  // Thử nghiệm: chỉ 1 video dùng server proxy (ẩn hẳn icon Drive) để kiểm tra độ ổn định trước khi áp dụng toàn site.
-  const isProxyPilot =
-    categorySlug === "1-tu-vung-co-ban" &&
-    lessonSlug === "lesson-1-mo-dau" &&
-    sectionSlug === "section-1-quoc-gia-va-quoc-tich";
-
   return (
     <div className="flex flex-col gap-6">
       <Breadcrumbs
@@ -62,13 +56,7 @@ export default async function SectionPage({
 
       <h1 className="text-2xl font-semibold tracking-tight">{section.title}</h1>
 
-      <VideoEmbed
-        categorySlug={category.slug}
-        lessonSlug={lesson.slug}
-        sectionSlug={section.slug}
-        title={section.title}
-        useProxy={isProxyPilot}
-      />
+      <VideoEmbed categorySlug={category.slug} lessonSlug={lesson.slug} sectionSlug={section.slug} />
 
       <div className="flex flex-wrap items-center justify-between gap-3">
         <CompleteToggle sectionId={sectionKey(category.slug, lesson.slug, section.slug)} />
