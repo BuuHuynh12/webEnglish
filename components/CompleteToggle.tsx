@@ -10,10 +10,10 @@ export default function CompleteToggle({ sectionId }: { sectionId: string }) {
       type="button"
       onClick={toggle}
       disabled={!loaded}
-      className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-colors disabled:opacity-50 ${
+      className={`inline-flex items-center gap-2 rounded-md border px-4 py-2 text-sm font-medium transition-colors disabled:opacity-50 ${
         complete
-          ? "bg-green-600 text-white hover:bg-green-700"
-          : "bg-black/10 text-black hover:bg-black/15 dark:bg-white/10 dark:text-white dark:hover:bg-white/15"
+          ? "border-success/30 bg-success-soft text-success"
+          : "border-border bg-background text-foreground hover:bg-surface"
       }`}
     >
       <span aria-hidden="true">{complete ? "✓" : "○"}</span>

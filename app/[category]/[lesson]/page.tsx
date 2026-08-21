@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -42,21 +43,37 @@ export default async function LessonPage({
         ]}
       />
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-6">
         <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
-        <ProgressBadge sectionIds={lesson.sections.map((s) => s.id)} />
+        <div className="flex items-center gap-3">
+          <ProgressBadge sectionIds={lesson.sections.map((s) => s.id)} />
+          {lesson.sections.length > 0 && (
+            <Link
+              href={`/${category.slug}/${lesson.slug}/${lesson.sections[0].slug}`}
+              className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary-hover"
+            >
+              Bắt đầu học
+            </Link>
+          )}
+        </div>
       </div>
 
-      <div className="flex flex-col gap-3">
-        {lesson.sections.map((section) => (
-          <SectionListItem
-            key={section.slug}
-            categorySlug={category.slug}
-            lessonSlug={lesson.slug}
-            section={section}
-          />
-        ))}
-      </div>
+      {lesson.sections.length === 0 ? (
+        <p className="text-sm text-muted-foreground">
+          Bài học này chưa có video, tài liệu sẽ được cập nhật sau.
+        </p>
+      ) : (
+        <div className="flex flex-col gap-3">
+          {lesson.sections.map((section) => (
+            <SectionListItem
+              key={section.slug}
+              categorySlug={category.slug}
+              lessonSlug={lesson.slug}
+              section={section}
+            />
+          ))}
+        </div>
+      )}
     </div>
   );
 }

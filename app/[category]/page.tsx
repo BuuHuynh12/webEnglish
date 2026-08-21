@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LessonListItem from "@/components/LessonListItem";
 import ProgressBadge from "@/components/ProgressBadge";
+import SkillIcon from "@/components/SkillIcon";
 import { LEVEL_LABELS, SKILL_LABELS, getAllCategories, getAllSectionIds, getCategory } from "@/lib/course";
 
 export function generateStaticParams() {
@@ -38,14 +39,19 @@ export default async function CategoryPage({
         ]}
       />
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <p className="text-sm text-black/60 dark:text-white/60">
-            {LEVEL_LABELS[category.level]} · {SKILL_LABELS[category.skill]}
-          </p>
-          <h1 className="text-2xl font-semibold tracking-tight">
-            {category.title.replace(/^\d+\.\s*/, "")}
-          </h1>
+      <div className="flex flex-wrap items-start justify-between gap-4 border-b border-border pb-6">
+        <div className="flex items-start gap-4">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-primary">
+            <SkillIcon skill={category.skill} className="h-5.5 w-5.5" />
+          </span>
+          <div>
+            <p className="text-sm font-medium text-muted-foreground">
+              {LEVEL_LABELS[category.level]} · {SKILL_LABELS[category.skill]}
+            </p>
+            <h1 className="text-2xl font-semibold tracking-tight">
+              {category.title.replace(/^\d+\.\s*/, "")}
+            </h1>
+          </div>
         </div>
         <ProgressBadge sectionIds={getAllSectionIds(category.lessons)} />
       </div>

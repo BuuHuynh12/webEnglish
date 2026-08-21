@@ -12,13 +12,21 @@ export default function LessonListItem({
   return (
     <Link
       href={`/${categorySlug}/${lesson.slug}`}
-      className="flex items-center justify-between gap-4 rounded-lg border border-black/10 px-4 py-3 transition-colors hover:border-black/30 dark:border-white/10 dark:hover:border-white/30"
+      className="group flex items-center gap-4 rounded-lg border border-border bg-background px-4 py-3.5 transition-colors hover:border-primary/40 hover:bg-surface"
     >
-      <div>
-        <h3 className="font-medium">{lesson.title}</h3>
-        <p className="text-sm text-black/60 dark:text-white/60">{lesson.sections.length} video</p>
+      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-surface text-sm font-medium text-muted-foreground group-hover:bg-accent-soft group-hover:text-primary">
+        {lesson.order}
+      </span>
+      <div className="min-w-0 flex-1">
+        <h3 className="truncate font-medium text-foreground">{lesson.title}</h3>
+        <p className="text-sm text-muted-foreground">
+          {lesson.sections.length > 0 ? `${lesson.sections.length} video` : "Chưa có video"}
+        </p>
       </div>
       <ProgressBadge sectionIds={lesson.sections.map((s) => s.id)} />
+      <span aria-hidden="true" className="shrink-0 text-muted-foreground">
+        →
+      </span>
     </Link>
   );
 }

@@ -22,17 +22,19 @@ export default function SectionListItem({
       href={`/${categorySlug}/${lessonSlug}/${section.slug}`}
       className={`flex items-center gap-3 rounded-lg border px-4 py-3 transition-colors ${
         active
-          ? "border-black/30 bg-black/5 dark:border-white/30 dark:bg-white/10"
-          : "border-black/10 hover:border-black/30 dark:border-white/10 dark:hover:border-white/30"
+          ? "border-primary/40 bg-accent-soft"
+          : "border-border bg-background hover:border-primary/40 hover:bg-surface"
       }`}
     >
       <span
         aria-hidden="true"
-        className={`shrink-0 ${loaded && complete ? "text-green-600" : "text-black/30 dark:text-white/30"}`}
+        className={`shrink-0 ${loaded && complete ? "text-success" : "text-muted-foreground/50"}`}
       >
         {loaded && complete ? "✓" : "○"}
       </span>
-      <span className="font-medium">{section.title}</span>
+      <span className={`font-medium ${active ? "text-primary" : "text-foreground"}`}>
+        {section.title}
+      </span>
     </Link>
   );
 }

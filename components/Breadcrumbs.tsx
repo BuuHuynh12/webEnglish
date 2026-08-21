@@ -7,17 +7,17 @@ export interface Crumb {
 
 export default function Breadcrumbs({ items }: { items: Crumb[] }) {
   return (
-    <nav aria-label="Breadcrumb" className="mb-6 text-sm text-black/60 dark:text-white/60">
-      <ol className="flex flex-wrap items-center gap-1">
+    <nav aria-label="Breadcrumb" className="mb-6 text-sm text-muted-foreground">
+      <ol className="flex flex-wrap items-center gap-1.5">
         {items.map((item, index) => (
-          <li key={index} className="flex items-center gap-1">
+          <li key={index} className="flex items-center gap-1.5">
             {index > 0 && <span aria-hidden="true">/</span>}
             {item.href ? (
-              <Link href={item.href} className="hover:underline">
+              <Link href={item.href} className="hover:text-primary hover:underline">
                 {item.label}
               </Link>
             ) : (
-              <span className="text-black/90 dark:text-white/90">{item.label}</span>
+              <span className="font-medium text-foreground">{item.label}</span>
             )}
           </li>
         ))}
