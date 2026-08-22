@@ -1,0 +1,492 @@
+{
+  "categories": [
+    {
+      "slug": "listening",
+      "title": "Listening",
+      "order": 1,
+      "level": "co-ban",
+      "skill": "listening",
+      "driveFolderId": "1uryi7slD-5DoSTJ0gKAxlpGdn_CzQtQT",
+      "lessons": [
+        {
+          "slug": "lesson-1",
+          "title": "Lesson 1",
+          "order": 1,
+          "sections": [
+            {
+              "id": "13xYSjaGvn0E2AMoVsZ8csoKnZEjRTJpI",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "13xYSjaGvn0E2AMoVsZ8csoKnZEjRTJpI"
+            },
+            {
+              "id": "1__Xcs7qZxxWNqtr0oZhEdOpURCEoRPG9",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 2,
+              "driveFileId": "1__Xcs7qZxxWNqtr0oZhEdOpURCEoRPG9"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2",
+          "title": "Lesson 2",
+          "order": 2,
+          "sections": [
+            {
+              "id": "1daZe2JyXsAECPqLdg0stX0pDleIYCm13",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 1,
+              "driveFileId": "1daZe2JyXsAECPqLdg0stX0pDleIYCm13"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3",
+          "title": "Lesson 3",
+          "order": 3,
+          "sections": [
+            {
+              "id": "1ojOWEi2GMdrk3lVDj_SUNYbKzlnIHo6R",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1ojOWEi2GMdrk3lVDj_SUNYbKzlnIHo6R"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4",
+          "title": "Lesson 4",
+          "order": 4,
+          "sections": [
+            {
+              "id": "1I7JwNOH-bVcV-MpvQoic6TXe9Zad8VF6",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1I7JwNOH-bVcV-MpvQoic6TXe9Zad8VF6"
+            },
+            {
+              "id": "1i_lhTWEivzXgkghAz9QDKLpP9IZT8HNV",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 2,
+              "driveFileId": "1i_lhTWEivzXgkghAz9QDKLpP9IZT8HNV"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-5",
+          "title": "Lesson 5",
+          "order": 5,
+          "sections": [
+            {
+              "id": "1YEmbKvJePx3Wg5QmKU7-sRmlDCH3X4eL",
+              "slug": "listening-45-tuong-thanh-less-5",
+              "title": "Listening 45 Tuong Thanh less 5",
+              "order": 1,
+              "driveFileId": "1YEmbKvJePx3Wg5QmKU7-sRmlDCH3X4eL"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6",
+          "title": "Lesson 6",
+          "order": 6,
+          "sections": [
+            {
+              "id": "1mhFR70bmUDTzaQD-s-tF0ggneI7XOERI",
+              "slug": "listening-45-tuong-thanh-less-6",
+              "title": "Listening 45 Tuong Thanh Less 6",
+              "order": 1,
+              "driveFileId": "1mhFR70bmUDTzaQD-s-tF0ggneI7XOERI"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7",
+          "title": "Lesson 7",
+          "order": 7,
+          "sections": [
+            {
+              "id": "1VzKWytwi_UeSeJHEhae96kK1O_QD7hPQ",
+              "slug": "listening-45-tuong-thanh-less-7",
+              "title": "Listening 45 Tuong Thanh less 7",
+              "order": 1,
+              "driveFileId": "1VzKWytwi_UeSeJHEhae96kK1O_QD7hPQ"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-8",
+          "title": "Lesson 8",
+          "order": 8,
+          "sections": [
+            {
+              "id": "1Hhi5-eHne0zK4MOLKjpyL3gkms_irk40",
+              "slug": "video-1",
+              "title": "Video 1",
+              "order": 1,
+              "driveFileId": "1Hhi5-eHne0zK4MOLKjpyL3gkms_irk40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "reading",
+      "title": "Reading",
+      "order": 2,
+      "level": "co-ban",
+      "skill": "reading",
+      "driveFolderId": "1akLz33SSJBrfZQVc5zjZ7P7tGK2blcLX",
+      "lessons": [
+        {
+          "slug": "lesson-1",
+          "title": "Lesson 1",
+          "order": 1,
+          "sections": [
+            {
+              "id": "1QQv_wX0hQSi7Lf5GcGkGwYLFESl-EKm6",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1QQv_wX0hQSi7Lf5GcGkGwYLFESl-EKm6"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2",
+          "title": "Lesson 2",
+          "order": 2,
+          "sections": [
+            {
+              "id": "15snf6L4hC8MOHHEx1tJx5nqR9HnJRaA6",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "15snf6L4hC8MOHHEx1tJx5nqR9HnJRaA6"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3",
+          "title": "Lesson 3",
+          "order": 3,
+          "sections": [
+            {
+              "id": "1uLhvAXCXrPSUllU0fPetjeenAuiHDzHU",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1uLhvAXCXrPSUllU0fPetjeenAuiHDzHU"
+            },
+            {
+              "id": "1T46zQ2YmPucjL4QswGpO6RnWVqUaVhe6",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 2,
+              "driveFileId": "1T46zQ2YmPucjL4QswGpO6RnWVqUaVhe6"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4",
+          "title": "Lesson 4",
+          "order": 4,
+          "sections": [
+            {
+              "id": "1kGPr3UKhvOMnzWuNulWOIFHAd027FWhm",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1kGPr3UKhvOMnzWuNulWOIFHAd027FWhm"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-5",
+          "title": "Lesson 5",
+          "order": 5,
+          "sections": [
+            {
+              "id": "1gV5pIE6LmX14swSP2rfBHP-bjOzHaVHD",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1gV5pIE6LmX14swSP2rfBHP-bjOzHaVHD"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6",
+          "title": "Lesson 6",
+          "order": 6,
+          "sections": [
+            {
+              "id": "1982vFBRa_UlGPVL-zdbMI-qySgDH3MQY",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1982vFBRa_UlGPVL-zdbMI-qySgDH3MQY"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7",
+          "title": "Lesson 7",
+          "order": 7,
+          "sections": [
+            {
+              "id": "1942Yurs3UfOYfPofqfsmV6mfkd4JDhBp",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1942Yurs3UfOYfPofqfsmV6mfkd4JDhBp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "speaking",
+      "title": "Speaking",
+      "order": 3,
+      "level": "co-ban",
+      "skill": "speaking",
+      "driveFolderId": "1ENGnGKE0VF0P5ZCk79o5HbOjVQRLnpQp",
+      "lessons": [
+        {
+          "slug": "lesson-1",
+          "title": "Lesson 1",
+          "order": 1,
+          "sections": [
+            {
+              "id": "1EMdZx2YLWVkszrKLIit1ZEpdPQLbVDRH",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1EMdZx2YLWVkszrKLIit1ZEpdPQLbVDRH"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2",
+          "title": "Lesson 2",
+          "order": 2,
+          "sections": [
+            {
+              "id": "1Xi5LDcps7xMH8y7TUnbzxpGfjRSDnDor",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1Xi5LDcps7xMH8y7TUnbzxpGfjRSDnDor"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3",
+          "title": "Lesson 3",
+          "order": 3,
+          "sections": [
+            {
+              "id": "1XUQF0YvTHi4dFsoYzzeZf6rXw0Vhbyj6",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1XUQF0YvTHi4dFsoYzzeZf6rXw0Vhbyj6"
+            },
+            {
+              "id": "1oRWFUkSRaxSKaBQtf1qVgU4wyn5Rr4xa",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 2,
+              "driveFileId": "1oRWFUkSRaxSKaBQtf1qVgU4wyn5Rr4xa"
+            },
+            {
+              "id": "1IuiW1rT2v6_B_SPGNfu9Dr5kuhqAskPC",
+              "slug": "section-3",
+              "title": "Section 3",
+              "order": 3,
+              "driveFileId": "1IuiW1rT2v6_B_SPGNfu9Dr5kuhqAskPC"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4",
+          "title": "Lesson 4",
+          "order": 4,
+          "sections": [
+            {
+              "id": "1iOYUPYyjldbn_X1ul_3ka0LuyHljIa9q",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1iOYUPYyjldbn_X1ul_3ka0LuyHljIa9q"
+            },
+            {
+              "id": "1LG9aE6fn8lynv9JPHMjo4HRmg8JKEedH",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 2,
+              "driveFileId": "1LG9aE6fn8lynv9JPHMjo4HRmg8JKEedH"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-5",
+          "title": "Lesson 5",
+          "order": 5,
+          "sections": [
+            {
+              "id": "1pYYJldFhgsyB1dvcnCUaFT6HqFcP2REt",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1pYYJldFhgsyB1dvcnCUaFT6HqFcP2REt"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6",
+          "title": "Lesson 6",
+          "order": 6,
+          "sections": [
+            {
+              "id": "1p4ONkzqUC7hRto0GG7Rj-NAYu7veVsnW",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1p4ONkzqUC7hRto0GG7Rj-NAYu7veVsnW"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "writing",
+      "title": "Writing",
+      "order": 4,
+      "level": "co-ban",
+      "skill": "writing",
+      "driveFolderId": "1WJDaca5JLBJ6gSSjzDVwfGL6lXjUsiYw",
+      "lessons": [
+        {
+          "slug": "lesson-1",
+          "title": "Lesson 1",
+          "order": 1,
+          "sections": [
+            {
+              "id": "10tiz5_JV6qx3L19nseKztQRATJ72gE0E",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "10tiz5_JV6qx3L19nseKztQRATJ72gE0E"
+            },
+            {
+              "id": "1V1upFzERewswU2CYWkvmStTrPT5KdW1v",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 2,
+              "driveFileId": "1V1upFzERewswU2CYWkvmStTrPT5KdW1v"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-2",
+          "title": "Lesson 2",
+          "order": 2,
+          "sections": [
+            {
+              "id": "13cwisqD384ELt4pkex4dMP2bsSxTazN2",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "13cwisqD384ELt4pkex4dMP2bsSxTazN2"
+            },
+            {
+              "id": "1P_7yljjqDDy2v_3cYf-p2ksqcKzBqOWN",
+              "slug": "section-2",
+              "title": "Section 2",
+              "order": 2,
+              "driveFileId": "1P_7yljjqDDy2v_3cYf-p2ksqcKzBqOWN"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-3",
+          "title": "Lesson 3",
+          "order": 3,
+          "sections": [
+            {
+              "id": "1ysM4Z9bd-zbqwIUaAROy8cjBnFImkX3R",
+              "slug": "writing-56-tuong-thanh-less-3",
+              "title": "Writing 56 Tuong Thanh Less 3",
+              "order": 1,
+              "driveFileId": "1ysM4Z9bd-zbqwIUaAROy8cjBnFImkX3R"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-4",
+          "title": "Lesson 4",
+          "order": 4,
+          "sections": [
+            {
+              "id": "1n6BUY8yfGDmaffKbaZR7XnISPNYkVEfZ",
+              "slug": "writing-45-ms-tuong-thanh-less-4",
+              "title": "Writing 45 Ms Tuong Thanh Less 4",
+              "order": 1,
+              "driveFileId": "1n6BUY8yfGDmaffKbaZR7XnISPNYkVEfZ"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-5",
+          "title": "Lesson 5",
+          "order": 5,
+          "sections": [
+            {
+              "id": "1Rycl_c638LL0tP7IB_Q9SIuqZagYlK0H",
+              "slug": "writing-45-tuong-thanh-less-5",
+              "title": "Writing 45 Tuong Thanh Less 5",
+              "order": 1,
+              "driveFileId": "1Rycl_c638LL0tP7IB_Q9SIuqZagYlK0H"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-6",
+          "title": "Lesson 6",
+          "order": 6,
+          "sections": [
+            {
+              "id": "1R8bFUPl0oOnSxvVgA2oQG63GdD5gob-C",
+              "slug": "writing-45-tuong-thanh-less-6",
+              "title": "Writing 45 Tuong Thanh Less 6",
+              "order": 1,
+              "driveFileId": "1R8bFUPl0oOnSxvVgA2oQG63GdD5gob-C"
+            }
+          ]
+        },
+        {
+          "slug": "lesson-7",
+          "title": "Lesson 7",
+          "order": 7,
+          "sections": [
+            {
+              "id": "1jQMqueupViu37IIqu_m5f86CMX7EP4o0",
+              "slug": "section-1",
+              "title": "Section 1",
+              "order": 1,
+              "driveFileId": "1jQMqueupViu37IIqu_m5f86CMX7EP4o0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

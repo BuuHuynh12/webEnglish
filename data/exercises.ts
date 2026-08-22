@@ -21,6 +21,7 @@ export interface SpeakingExercise {
 export type Exercise = MultipleChoiceExercise | FillBlankExercise | SpeakingExercise;
 
 export interface LessonExerciseSet {
+  courseSlug: string;
   categorySlug: string;
   lessonSlug: string;
   exercises: Exercise[];

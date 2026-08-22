@@ -6,14 +6,15 @@ import SectionListItem from "@/components/SectionListItem";
 import ProgressBadge from "@/components/ProgressBadge";
 import { getLesson, sectionKey } from "@/lib/course";
 import { getExercisesForLesson } from "@/lib/exercises";
+import { getCourseMeta } from "@/lib/courses-registry";
 
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ category: string; lesson: string }>;
+  params: Promise<{ course: string; category: string; lesson: string }>;
 }): Promise<Metadata> {
-  const { category: categorySlug, lesson: lessonSlug } = await params;
-  const found = getLesson(categorySlug, lessonSlug);
+  const { course, category: categorySlug, lesson: lessonSlug } = await params;
+  const found = getLesson(course, categorySlug, lessonSlug);
   if (!found) return {};
   return { title: `${found.lesson.title} — ${found.category.title} — KhoaMatGoc` };
 }
@@ -21,20 +22,24 @@ export async function generateMetadata({
 export default async function LessonPage({
   params,
 }: {
-  params: Promise<{ category: string; lesson: string }>;
+  params: Promise<{ language: string; track: string; course: string; category: string; lesson: string }>;
 }) {
-  const { category: categorySlug, lesson: lessonSlug } = await params;
-  const found = getLesson(categorySlug, lessonSlug);
-  if (!found) notFound();
+  const { language, track, course, category: categorySlug, lesson: lessonSlug } = await params;
+  const found = getLesson(course, categorySlug, lessonSlug);
+  const courseMeta = getCourseMeta(course);
+  if (!found || !courseMeta) notFound();
   const { category, lesson } = found;
-  const exerciseSet = getExercisesForLesson(categorySlug, lessonSlug);
+  const exerciseSet = getExercisesForLesson(course, categorySlug, lessonSlug);
+
+  const basePath = `/${language}/${track}/${course}`;
 
   return (
     <div className="flex flex-col gap-6">
       <Breadcrumbs
         items={[
           { label: "Trang chủ", href: "/" },
-          { label: category.title, href: `/${category.slug}` },
+          { label: courseMeta.title, href: basePath },
+          { label: category.title, href: `${basePath}/${category.slug}` },
           { label: lesson.title },
         ]}
       />
@@ -43,11 +48,13 @@ export default async function LessonPage({
         <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
         <div className="flex items-center gap-3">
           <ProgressBadge
-            sectionIds={lesson.sections.map((s) => sectionKey(category.slug, lesson.slug, s.slug))}
+            sectionIds={lesson.sections.map((s) =>
+              sectionKey(course, category.slug, lesson.slug, s.slug)
+            )}
           />
           {exerciseSet && (
             <Link
-              href={`/${category.slug}/${lesson.slug}/luyen-tap`}
+              href={`${basePath}/${category.slug}/${lesson.slug}/luyen-tap`}
               className="rounded-md border border-primary px-4 py-2 text-sm font-medium text-primary transition-colors hover:bg-accent-soft"
             >
               Luyện tập
@@ -55,7 +62,7 @@ export default async function LessonPage({
           )}
           {lesson.sections.length > 0 && (
             <Link
-              href={`/${category.slug}/${lesson.slug}/${lesson.sections[0].slug}`}
+              href={`${basePath}/${category.slug}/${lesson.slug}/${lesson.sections[0].slug}`}
               className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary-hover"
             >
               Bắt đầu học
@@ -73,6 +80,8 @@ export default async function LessonPage({
           {lesson.sections.map((section) => (
             <SectionListItem
               key={section.slug}
+              basePath={basePath}
+              courseSlug={course}
               categorySlug={category.slug}
               lessonSlug={lesson.slug}
               section={section}

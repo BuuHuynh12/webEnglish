@@ -1,7 +1,5 @@
-import rawCourseData from "@/data/course-data.json";
 import type {
   Category,
-  CourseData,
   Lesson,
   Level,
   PublicCategory,
@@ -9,8 +7,7 @@ import type {
   Section,
   Skill,
 } from "@/data/types";
-
-const courseData = rawCourseData as CourseData;
+import { getCourseData } from "@/lib/courses-registry";
 
 export const LEVEL_ORDER: Level[] = ["co-ban", "trung-cap", "nang-cao"];
 
@@ -24,21 +21,26 @@ export const SKILL_LABELS: Record<Skill, string> = {
   "tu-vung": "Từ vựng",
   "ngu-phap": "Ngữ pháp",
   "phat-am": "Phát âm",
+  listening: "Listening",
+  reading: "Reading",
+  speaking: "Speaking",
+  writing: "Writing",
 };
 
-export function getAllCategories(): Category[] {
-  return courseData.categories;
+export function getAllCategories(courseSlug: string): Category[] {
+  return getCourseData(courseSlug)?.categories ?? [];
 }
 
-export function getCategory(categorySlug: string): Category | undefined {
-  return courseData.categories.find((c) => c.slug === categorySlug);
+export function getCategory(courseSlug: string, categorySlug: string): Category | undefined {
+  return getAllCategories(courseSlug).find((c) => c.slug === categorySlug);
 }
 
 export function getLesson(
+  courseSlug: string,
   categorySlug: string,
   lessonSlug: string
 ): { category: Category; lesson: Lesson } | undefined {
-  const category = getCategory(categorySlug);
+  const category = getCategory(courseSlug, categorySlug);
   if (!category) return undefined;
   const lesson = category.lessons.find((l) => l.slug === lessonSlug);
   if (!lesson) return undefined;
@@ -46,11 +48,12 @@ export function getLesson(
 }
 
 export function getSection(
+  courseSlug: string,
   categorySlug: string,
   lessonSlug: string,
   sectionSlug: string
 ): { category: Category; lesson: Lesson; section: Section } | undefined {
-  const found = getLesson(categorySlug, lessonSlug);
+  const found = getLesson(courseSlug, categorySlug, lessonSlug);
   if (!found) return undefined;
   const section = found.lesson.sections.find((s) => s.slug === sectionSlug);
   if (!section) return undefined;
@@ -58,11 +61,12 @@ export function getSection(
 }
 
 export function getAdjacentSections(
+  courseSlug: string,
   categorySlug: string,
   lessonSlug: string,
   sectionSlug: string
 ): { prev: Section | null; next: Section | null } {
-  const found = getLesson(categorySlug, lessonSlug);
+  const found = getLesson(courseSlug, categorySlug, lessonSlug);
   if (!found) return { prev: null, next: null };
   const index = found.lesson.sections.findIndex((s) => s.slug === sectionSlug);
   if (index === -1) return { prev: null, next: null };
@@ -72,12 +76,13 @@ export function getAdjacentSections(
   };
 }
 
-export function groupCategoriesByLevel(): { level: Level; categories: Category[] }[] {
+export function groupCategoriesByLevel(
+  courseSlug: string
+): { level: Level; categories: Category[] }[] {
+  const categories = getAllCategories(courseSlug);
   return LEVEL_ORDER.map((level) => ({
     level,
-    categories: courseData.categories
-      .filter((c) => c.level === level)
-      .sort((a, b) => a.order - b.order),
+    categories: categories.filter((c) => c.level === level).sort((a, b) => a.order - b.order),
   }));
 }
 
@@ -132,19 +137,30 @@ export function countSections(lessons: Lesson[]): number {
 }
 
 /** Progress-tracking key — deliberately NOT the Drive file id, so it's safe to send to the browser everywhere. */
-export function sectionKey(categorySlug: string, lessonSlug: string, sectionSlug: string): string {
-  return `${categorySlug}/${lessonSlug}/${sectionSlug}`;
+export function sectionKey(
+  courseSlug: string,
+  categorySlug: string,
+  lessonSlug: string,
+  sectionSlug: string
+): string {
+  return `${courseSlug}/${categorySlug}/${lessonSlug}/${sectionSlug}`;
 }
 
-export function getAllSectionKeys(categorySlug: string, lessons: Lesson[]): string[] {
+export function getAllSectionKeys(
+  courseSlug: string,
+  categorySlug: string,
+  lessons: Lesson[]
+): string[] {
   return lessons.flatMap((lesson) =>
-    lesson.sections.map((s) => sectionKey(categorySlug, lesson.slug, s.slug))
+    lesson.sections.map((s) => sectionKey(courseSlug, categorySlug, lesson.slug, s.slug))
   );
 }
 
 /** Drive-ID-free course tree, safe to pass into client components on every page (e.g. the nav sidebar). */
-export function getPublicNavGroups(): { level: Level; categories: PublicCategory[] }[] {
-  return groupCategoriesByLevel().map((group) => ({
+export function getPublicNavGroups(
+  courseSlug: string
+): { level: Level; categories: PublicCategory[] }[] {
+  return groupCategoriesByLevel(courseSlug).map((group) => ({
     level: group.level,
     categories: group.categories.map((category) => ({
       slug: category.slug,
@@ -160,7 +176,7 @@ export function getPublicNavGroups(): { level: Level; categories: PublicCategory
           slug: section.slug,
           title: section.title,
           order: section.order,
-          key: sectionKey(category.slug, lesson.slug, section.slug),
+          key: sectionKey(courseSlug, category.slug, lesson.slug, section.slug),
         })),
       })),
     })),

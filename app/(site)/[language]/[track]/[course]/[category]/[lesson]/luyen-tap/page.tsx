@@ -4,14 +4,15 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ExerciseList from "@/components/ExerciseList";
 import { getLesson } from "@/lib/course";
 import { getExercisesForLesson } from "@/lib/exercises";
+import { getCourseMeta } from "@/lib/courses-registry";
 
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ category: string; lesson: string }>;
+  params: Promise<{ course: string; category: string; lesson: string }>;
 }): Promise<Metadata> {
-  const { category: categorySlug, lesson: lessonSlug } = await params;
-  const found = getLesson(categorySlug, lessonSlug);
+  const { course, category: categorySlug, lesson: lessonSlug } = await params;
+  const found = getLesson(course, categorySlug, lessonSlug);
   if (!found) return {};
   return { title: `Luyện tập — ${found.lesson.title} — KhoaMatGoc` };
 }
@@ -19,21 +20,25 @@ export async function generateMetadata({
 export default async function PracticePage({
   params,
 }: {
-  params: Promise<{ category: string; lesson: string }>;
+  params: Promise<{ language: string; track: string; course: string; category: string; lesson: string }>;
 }) {
-  const { category: categorySlug, lesson: lessonSlug } = await params;
-  const found = getLesson(categorySlug, lessonSlug);
-  const exerciseSet = getExercisesForLesson(categorySlug, lessonSlug);
-  if (!found || !exerciseSet) notFound();
+  const { language, track, course, category: categorySlug, lesson: lessonSlug } = await params;
+  const found = getLesson(course, categorySlug, lessonSlug);
+  const exerciseSet = getExercisesForLesson(course, categorySlug, lessonSlug);
+  const courseMeta = getCourseMeta(course);
+  if (!found || !exerciseSet || !courseMeta) notFound();
   const { category, lesson } = found;
+
+  const basePath = `/${language}/${track}/${course}`;
 
   return (
     <div className="flex flex-col gap-6">
       <Breadcrumbs
         items={[
           { label: "Trang chủ", href: "/" },
-          { label: category.title, href: `/${category.slug}` },
-          { label: lesson.title, href: `/${category.slug}/${lesson.slug}` },
+          { label: courseMeta.title, href: basePath },
+          { label: category.title, href: `${basePath}/${category.slug}` },
+          { label: lesson.title, href: `${basePath}/${category.slug}/${lesson.slug}` },
           { label: "Luyện tập" },
         ]}
       />

@@ -1,5 +1,6 @@
 [
   {
+    "courseSlug": "khoa-mat-goc",
     "categorySlug": "1-tu-vung-co-ban",
     "lessonSlug": "lesson-1-mo-dau",
     "exercises": [
@@ -40,6 +41,7 @@
     ]
   },
   {
+    "courseSlug": "khoa-mat-goc",
     "categorySlug": "3-phat-am-co-ban",
     "lessonSlug": "lesson-1-tong-quan-phat-am",
     "exercises": [

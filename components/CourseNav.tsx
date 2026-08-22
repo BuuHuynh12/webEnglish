@@ -9,11 +9,13 @@ import { useSectionComplete } from "@/hooks/useProgress";
 import SkillIcon from "@/components/SkillIcon";
 
 function NavSectionLink({
+  basePath,
   categorySlug,
   lessonSlug,
   section,
   active,
 }: {
+  basePath: string;
   categorySlug: string;
   lessonSlug: string;
   section: PublicSection;
@@ -23,7 +25,7 @@ function NavSectionLink({
 
   return (
     <Link
-      href={`/${categorySlug}/${lessonSlug}/${section.slug}`}
+      href={`${basePath}/${categorySlug}/${lessonSlug}/${section.slug}`}
       className={`flex items-start gap-2 rounded-md px-2 py-1.5 text-sm transition-colors ${
         active
           ? "bg-accent-soft font-medium text-primary"
@@ -46,22 +48,27 @@ function lessonKey(categorySlug: string, lessonSlug: string) {
 }
 
 export default function CourseNav({
+  basePath,
   groups,
 }: {
+  basePath: string;
   groups: { level: Level; categories: PublicCategory[] }[];
 }) {
   const pathname = usePathname();
-  const segments = pathname.split("/").filter(Boolean);
+  const relativePath = pathname.startsWith(basePath) ? pathname.slice(basePath.length) : pathname;
+  const segments = relativePath.split("/").filter(Boolean);
   const activeCategorySlug = segments[0];
   const activeLessonSlug = segments[1];
   const activeSectionSlug = segments[2];
 
-  const activeLevel = groups.find((g) =>
+  const nonEmptyGroups = groups.filter((g) => g.categories.length > 0);
+
+  const activeLevel = nonEmptyGroups.find((g) =>
     g.categories.some((c) => c.slug === activeCategorySlug)
   )?.level;
 
   const [expandedLevels, setExpandedLevels] = useState<Set<Level>>(
-    () => new Set(activeLevel ? [activeLevel] : [groups[0]?.level])
+    () => new Set(activeLevel ? [activeLevel] : [nonEmptyGroups[0]?.level])
   );
   const [expandedLessons, setExpandedLessons] = useState<Set<string>>(
     () =>
@@ -101,24 +108,28 @@ export default function CourseNav({
     });
   }
 
+  const showLevelHeader = nonEmptyGroups.length > 1;
+
   return (
     <nav className="flex flex-col gap-1">
-      {groups.map((group) => {
-        const levelOpen = expandedLevels.has(group.level);
+      {nonEmptyGroups.map((group) => {
+        const levelOpen = !showLevelHeader || expandedLevels.has(group.level);
         const plan = getPublicLearningPlan(group.categories);
 
         return (
           <div key={group.level}>
-            <button
-              type="button"
-              onClick={() => toggleLevel(group.level)}
-              className="flex w-full items-center justify-between rounded-md px-2 py-2 text-sm font-semibold text-foreground hover:bg-white"
-            >
-              Lộ trình {LEVEL_LABELS[group.level]}
-              <span aria-hidden="true" className="text-muted-foreground">
-                {levelOpen ? "▾" : "▸"}
-              </span>
-            </button>
+            {showLevelHeader && (
+              <button
+                type="button"
+                onClick={() => toggleLevel(group.level)}
+                className="flex w-full items-center justify-between rounded-md px-2 py-2 text-sm font-semibold text-foreground hover:bg-white"
+              >
+                Lộ trình {LEVEL_LABELS[group.level]}
+                <span aria-hidden="true" className="text-muted-foreground">
+                  {levelOpen ? "▾" : "▸"}
+                </span>
+              </button>
+            )}
 
             {levelOpen && (
               <div className="ml-1 flex flex-col gap-0.5 border-l border-border pl-2">
@@ -168,6 +179,7 @@ export default function CourseNav({
                             lesson.sections.map((section) => (
                               <NavSectionLink
                                 key={section.slug}
+                                basePath={basePath}
                                 categorySlug={category.slug}
                                 lessonSlug={lesson.slug}
                                 section={section}

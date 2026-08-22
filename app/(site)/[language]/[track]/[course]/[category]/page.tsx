@@ -5,14 +5,15 @@ import LessonListItem from "@/components/LessonListItem";
 import ProgressBadge from "@/components/ProgressBadge";
 import SkillIcon from "@/components/SkillIcon";
 import { LEVEL_LABELS, SKILL_LABELS, getAllSectionKeys, getCategory } from "@/lib/course";
+import { getCourseMeta } from "@/lib/courses-registry";
 
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ category: string }>;
+  params: Promise<{ course: string; category: string }>;
 }): Promise<Metadata> {
-  const { category: categorySlug } = await params;
-  const category = getCategory(categorySlug);
+  const { course, category: categorySlug } = await params;
+  const category = getCategory(course, categorySlug);
   if (!category) return {};
   return { title: `${category.title} — KhoaMatGoc` };
 }
@@ -20,17 +21,21 @@ export async function generateMetadata({
 export default async function CategoryPage({
   params,
 }: {
-  params: Promise<{ category: string }>;
+  params: Promise<{ language: string; track: string; course: string; category: string }>;
 }) {
-  const { category: categorySlug } = await params;
-  const category = getCategory(categorySlug);
-  if (!category) notFound();
+  const { language, track, course, category: categorySlug } = await params;
+  const category = getCategory(course, categorySlug);
+  const courseMeta = getCourseMeta(course);
+  if (!category || !courseMeta) notFound();
+
+  const basePath = `/${language}/${track}/${course}`;
 
   return (
     <div className="flex flex-col gap-6">
       <Breadcrumbs
         items={[
           { label: "Trang chủ", href: "/" },
+          { label: courseMeta.title, href: basePath },
           { label: category.title },
         ]}
       />
@@ -49,12 +54,18 @@ export default async function CategoryPage({
             </h1>
           </div>
         </div>
-        <ProgressBadge sectionIds={getAllSectionKeys(category.slug, category.lessons)} />
+        <ProgressBadge sectionIds={getAllSectionKeys(course, category.slug, category.lessons)} />
       </div>
 
       <div className="flex flex-col gap-3">
         {category.lessons.map((lesson) => (
-          <LessonListItem key={lesson.slug} categorySlug={category.slug} lesson={lesson} />
+          <LessonListItem
+            key={lesson.slug}
+            basePath={basePath}
+            courseSlug={course}
+            categorySlug={category.slug}
+            lesson={lesson}
+          />
         ))}
       </div>
     </div>

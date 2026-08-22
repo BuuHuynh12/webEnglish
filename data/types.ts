@@ -1,5 +1,22 @@
 export type Level = "co-ban" | "trung-cap" | "nang-cao";
-export type Skill = "tu-vung" | "ngu-phap" | "phat-am";
+export type Skill =
+  | "tu-vung"
+  | "ngu-phap"
+  | "phat-am"
+  | "listening"
+  | "reading"
+  | "speaking"
+  | "writing";
+
+export type Language = "tieng-anh" | "tieng-trung";
+export type Track = "ielts" | "toeic";
+
+export interface CourseMeta {
+  slug: string;
+  title: string;
+  language: Language;
+  track: Track;
+}
 
 export interface Section {
   id: string;

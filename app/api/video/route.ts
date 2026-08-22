@@ -10,19 +10,20 @@ export async function GET(request: Request) {
   }
 
   const { searchParams } = new URL(request.url);
+  const course = searchParams.get("course");
   const category = searchParams.get("category");
   const lesson = searchParams.get("lesson");
   const section = searchParams.get("section");
   const apiKey = process.env.GOOGLE_DRIVE_API_KEY;
 
-  if (!category || !lesson || !section) {
+  if (!course || !category || !lesson || !section) {
     return new Response("Thiếu tham số.", { status: 400 });
   }
   if (!apiKey) {
     return new Response("Server chưa cấu hình API key.", { status: 500 });
   }
 
-  const found = getSection(category, lesson, section);
+  const found = getSection(course, category, lesson, section);
   if (!found) {
     return new Response("Không tìm thấy video.", { status: 404 });
   }
